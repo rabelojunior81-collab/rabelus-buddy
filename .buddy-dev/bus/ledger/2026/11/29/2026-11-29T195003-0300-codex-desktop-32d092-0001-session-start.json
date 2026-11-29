@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "id": "2026-11-29T195003-0300-codex-desktop-32d092-0001",
+  "ts": "2026-11-29T19:50:03-03:00",
+  "utc": "2026-11-29T22:50:03.853Z",
+  "session": "codex-desktop-32d092",
+  "seq": 1,
+  "harness": "codex-desktop",
+  "model": "glm-5.3-flash:cloud",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "main",
+  "type": "session-start",
+  "summary": "despertar completo do buddy-dev e casa nova em Docker no macOS",
+  "refs": [],
+  "data": {}
+}

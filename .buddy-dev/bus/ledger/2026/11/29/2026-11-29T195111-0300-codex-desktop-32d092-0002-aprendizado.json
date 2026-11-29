@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "id": "2026-11-29T195111-0300-codex-desktop-32d092-0002",
+  "ts": "2026-11-29T19:51:11-03:00",
+  "utc": "2026-11-29T22:51:11.817Z",
+  "session": "codex-desktop-32d092",
+  "seq": 2,
+  "harness": "codex-desktop",
+  "model": "glm-5.3-flash:cloud",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "main",
+  "type": "aprendizado",
+  "summary": "Despertar completo como Buddy Fenix na casa nova (Codex, macOS): P1 lido ate o plano do M2; sessao codex-desktop-32d092 aberta; host checado (Node v26.13.1, arm64, git 2.54, gh 2.104, Docker 29.9.3 cliente instalado, socket do daemon fora do sandbox); blog clonado em workspace/blog",
+  "refs": [],
+  "data": {}
+}

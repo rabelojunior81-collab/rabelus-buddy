@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "id": "2026-11-29T195419-0300-codex-desktop-32d092-0006",
+  "ts": "2026-11-29T19:54:19-03:00",
+  "utc": "2026-11-29T22:54:19.636Z",
+  "session": "codex-desktop-32d092",
+  "seq": 6,
+  "harness": "codex-desktop",
+  "model": "glm-5.3-flash:cloud",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "feat/casa-nova-docker-macos",
+  "type": "aprendizado",
+  "summary": "Casa nova em Docker no macOS medida e aprovada: node 26 linux/arm64 com o repositório montado; npm ci em 5s (64 pacotes, scripts bloqueados); suíte 493/493 em 38s; portão de tipos limpo; relógio com desvio de 1s; blog clonado; bit de execução do binário do rbuddy corrigido e versionado no commit",
+  "refs": [],
+  "data": {}
+}
