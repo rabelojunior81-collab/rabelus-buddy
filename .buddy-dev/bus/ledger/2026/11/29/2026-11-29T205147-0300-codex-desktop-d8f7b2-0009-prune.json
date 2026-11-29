@@ -1,0 +1,23 @@
+{
+  "v": 1,
+  "id": "2026-11-29T205147-0300-codex-desktop-d8f7b2-0009",
+  "ts": "2026-11-29T20:51:47-03:00",
+  "utc": "2026-11-29T23:51:47.934Z",
+  "session": "codex-desktop-d8f7b2",
+  "seq": 9,
+  "harness": "codex-desktop",
+  "model": "desconhecido",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "main",
+  "type": "prune",
+  "summary": "1 removida(s), 0 arquivada(s)",
+  "refs": [],
+  "data": {
+    "removed": [
+      "chore/pr96-registros"
+    ],
+    "archived": [],
+    "kept": [],
+    "skipped": []
+  }
+}
