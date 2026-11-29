@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "id": "2026-11-29T204101-0300-codex-desktop-a79f19-0010",
+  "ts": "2026-11-29T20:41:01-03:00",
+  "utc": "2026-11-29T23:41:01.051Z",
+  "session": "codex-desktop-a79f19",
+  "seq": 10,
+  "harness": "codex-desktop",
+  "model": "desconhecido",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "feat/casa-nova-docker-macos",
+  "type": "release",
+  "summary": "docs/30-governanca/dependencias.json",
+  "refs": [],
+  "data": {}
+}
