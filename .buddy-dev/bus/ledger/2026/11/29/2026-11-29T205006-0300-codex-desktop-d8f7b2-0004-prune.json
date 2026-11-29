@@ -1,0 +1,23 @@
+{
+  "v": 1,
+  "id": "2026-11-29T205006-0300-codex-desktop-d8f7b2-0004",
+  "ts": "2026-11-29T20:50:06-03:00",
+  "utc": "2026-11-29T23:50:06.866Z",
+  "session": "codex-desktop-d8f7b2",
+  "seq": 4,
+  "harness": "codex-desktop",
+  "model": "desconhecido",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "main",
+  "type": "prune",
+  "summary": "1 removida(s), 0 arquivada(s)",
+  "refs": [],
+  "data": {
+    "removed": [
+      "feat/casa-nova-docker-macos"
+    ],
+    "archived": [],
+    "kept": [],
+    "skipped": []
+  }
+}

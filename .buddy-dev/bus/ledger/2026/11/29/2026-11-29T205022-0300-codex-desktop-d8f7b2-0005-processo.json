@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "id": "2026-11-29T205022-0300-codex-desktop-d8f7b2-0005",
+  "ts": "2026-11-29T20:50:22-03:00",
+  "utc": "2026-11-29T23:50:22.871Z",
+  "session": "codex-desktop-d8f7b2",
+  "seq": 5,
+  "harness": "codex-desktop",
+  "model": "desconhecido",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "main",
+  "type": "processo",
+  "summary": "PR 96 mergeado na main com CI verde e branch removida; console in-app ja aberta.",
+  "refs": [],
+  "data": {}
+}
