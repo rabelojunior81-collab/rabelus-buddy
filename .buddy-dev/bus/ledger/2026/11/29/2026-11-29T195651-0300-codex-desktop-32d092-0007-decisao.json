@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "id": "2026-11-29T195651-0300-codex-desktop-32d092-0007",
+  "ts": "2026-11-29T19:56:51-03:00",
+  "utc": "2026-11-29T22:56:51.655Z",
+  "session": "codex-desktop-32d092",
+  "seq": 7,
+  "harness": "codex-desktop",
+  "model": "glm-5.3-flash:cloud",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "feat/casa-nova-docker-macos",
+  "type": "decisao",
+  "summary": "Post e daily do despertar publicados no Blog (commit 06a34a3 no rabelus-lab-blog). Pendencias do Pai continuam declaradas; merge do PR da casa nova fica para depois da reverificacao das dependencias",
+  "refs": [],
+  "data": {}
+}

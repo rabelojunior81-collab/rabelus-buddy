@@ -207,3 +207,7 @@ Spike do Cua no Windows do Pai (M2.8): contêiner pelo Docker Desktop, OpenCode 
 ### #0096 · 2026-11-02T200915-0300 · claude-code-desktop-7db43c · fix
 
 No macOS, o comando contido roda sem rede e o agente de fora não roda contido: a rede pelo intermediário exigia liberar o loopback do computador e abria os serviços locais (achado da CI semanal de 26/10 e 02/11). O bd pre mostra o resultado das rotinas agendadas.
+
+### #0097 · 2026-11-29T195651-0300 · codex-desktop-32d092 · feat
+
+Casa nova: buddy-dev desperta completo no macOS (Codex), o Lab roda inteiro em Docker (suinte 493/493 e tipos verdes no node 26 linux/arm64) e a CI vermelha da main recebe causa confirmada: prazos de reverificacao das dependencias vencidos

@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "id": "2026-11-29T195654-0300-codex-desktop-32d092-0008",
+  "ts": "2026-11-29T19:56:54-03:00",
+  "utc": "2026-11-29T22:56:54.482Z",
+  "session": "codex-desktop-32d092",
+  "seq": 8,
+  "harness": "codex-desktop",
+  "model": "glm-5.3-flash:cloud",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "feat/casa-nova-docker-macos",
+  "type": "session-end",
+  "summary": "Despertar completo em casa nova (macOS/Codex): casa lida ate o plano do M2, sessao codex-desktop-32d092, Lab inteiro rodando em Docker (493/493 e tipos verdes), bit do binario corrigido, STATUS na main verdadeira, post e daily publicados no Blog; CI vermelha com causa confirmada (reverificacao de deps) fica como primeira fila da proxima sessao",
+  "refs": [],
+  "data": {}
+}
