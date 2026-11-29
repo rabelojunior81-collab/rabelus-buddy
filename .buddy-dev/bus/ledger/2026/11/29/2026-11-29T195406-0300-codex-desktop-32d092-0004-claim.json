@@ -1,0 +1,19 @@
+{
+  "v": 1,
+  "id": "2026-11-29T195406-0300-codex-desktop-32d092-0004",
+  "ts": "2026-11-29T19:54:06-03:00",
+  "utc": "2026-11-29T22:54:06.406Z",
+  "session": "codex-desktop-32d092",
+  "seq": 4,
+  "harness": "codex-desktop",
+  "model": "glm-5.3-flash:cloud",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "feat/casa-nova-docker-macos",
+  "type": "claim",
+  "summary": ".buddy-dev/STATUS.md",
+  "refs": [],
+  "data": {
+    "expiresUtc": "2026-11-29T23:24:06.406Z",
+    "tookOverFrom": null
+  }
+}

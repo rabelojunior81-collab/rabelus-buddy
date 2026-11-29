@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "id": "2026-11-29T204100-0300-codex-desktop-a79f19-0008",
+  "ts": "2026-11-29T20:41:00-03:00",
+  "utc": "2026-11-29T23:41:00.922Z",
+  "session": "codex-desktop-a79f19",
+  "seq": 8,
+  "harness": "codex-desktop",
+  "model": "desconhecido",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "feat/casa-nova-docker-macos",
+  "type": "release",
+  "summary": ".buddy-dev/LEARNING-CURVE.md",
+  "refs": [],
+  "data": {}
+}

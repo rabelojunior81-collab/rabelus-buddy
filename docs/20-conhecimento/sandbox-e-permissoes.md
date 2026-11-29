@@ -1,6 +1,6 @@
 # Sandbox e permissões em harnesses de agentes
 
-**Classe:** CONHECIMENTO · **Última verificação:** 2026-10-21T13:36:00-03:00 · **Estado:** vigente · **Reverificar:** no início do spike do M2 e a cada 30 dias
+**Classe:** CONHECIMENTO · **Última verificação:** 2026-11-29T20:30:45-03:00 · **Estado:** vigente · **Reverificar:** a cada 30 dias
 
 ## O que importa para o buddy
 
@@ -29,7 +29,13 @@ Isolamento de SO sem VM (Seatbelt no macOS, bubblewrap + seccomp no Linux) é o 
 | OpenCode 2.0.32: o `serve` privado sobe contido; o `acp` encontra um servidor privado por `XDG_CONFIG_HOME` e `XDG_STATE_HOME` (registro em `opencode/service.json` com url e senha), o que funciona fora da contenção | experimentos no Windows do Pai; issues anomalyco/opencode #47206, #52021, #56708 | 2026-10-25 |
 | Computador do Pai: Windows 11 Pro **26H2, build 26300.9711** (acima do mínimo do MXC); `wsl.exe` presente; `bwrap` ausente (é Windows) | registro do Windows (leitura) | 2026-10-21 |
 
+## Reverificação da contenção (2026-11-29)
+
+`@microsoft/mxc-sdk` 1.0.1 continua sem aviso no OSV; a versão `latest` é 1.1.0 (MIT; Node ≥ 24). A atualização de linha é para PR próprio e teste com toda a suíte. Fontes: registro npm e OSV.dev, 2026-11-29T20:30:45-03:00; `npm audit --package-lock-only`: 0 vulnerabilidade alta/crítica.
+
 ## Histórico de verificações
+
+- 2026-11-29T20:30:45-03:00 · buddy-dev (codex-desktop-a79f19) · reverificação do MXC: versão, licença e avisos; sem vulnerabilidade alta/crítica
 
 - 2026-10-14T11:40:00-03:00 · buddy-dev (claude-code-5c038b) · criação da ficha (Revisão 0.2)
 - 2026-10-21T13:36:00-03:00 · buddy-dev (claude-code-desktop-2ea315) · reverificação ao vivo para a SPEC 0003 (M2): versões novas das duas candidatas, Windows em alfa no `sandbox-runtime`, requisitos do MXC no Windows e o build do computador do Pai

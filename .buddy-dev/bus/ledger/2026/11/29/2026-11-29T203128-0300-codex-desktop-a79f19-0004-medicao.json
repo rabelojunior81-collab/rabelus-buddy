@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "id": "2026-11-29T203128-0300-codex-desktop-a79f19-0004",
+  "ts": "2026-11-29T20:31:28-03:00",
+  "utc": "2026-11-29T23:31:28.760Z",
+  "session": "codex-desktop-a79f19",
+  "seq": 4,
+  "harness": "codex-desktop",
+  "model": "desconhecido",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "feat/casa-nova-docker-macos",
+  "type": "medicao",
+  "summary": "Gate de dependencias ficou verde apos reverificacao; suinte 493/493; npm audit 0 alta/critica; typecheck verde depois de instalar o pacote opcional do TypeScript para darwin-arm64.",
+  "refs": [],
+  "data": {}
+}

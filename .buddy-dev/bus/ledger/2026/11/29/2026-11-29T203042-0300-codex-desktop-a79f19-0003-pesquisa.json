@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "id": "2026-11-29T203042-0300-codex-desktop-a79f19-0003",
+  "ts": "2026-11-29T20:30:42-03:00",
+  "utc": "2026-11-29T23:30:42.997Z",
+  "session": "codex-desktop-a79f19",
+  "seq": 3,
+  "harness": "codex-desktop",
+  "model": "desconhecido",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "feat/casa-nova-docker-macos",
+  "type": "pesquisa",
+  "summary": "Reverificacao ao vivo das 12 dependencias vencidas: registro npm, OSV e npm audit; nenhuma vulnerabilidade alta ou critica nas versoes atuais; versoes novas existem e devem entrar em PR separado, para nao misturar com a casa nova.",
+  "refs": [],
+  "data": {}
+}

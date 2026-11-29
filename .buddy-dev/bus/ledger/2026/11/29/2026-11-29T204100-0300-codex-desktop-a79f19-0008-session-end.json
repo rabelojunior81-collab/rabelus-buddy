@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "id": "2026-11-29T204100-0300-codex-desktop-a79f19-0008",
+  "ts": "2026-11-29T20:41:00-03:00",
+  "utc": "2026-11-29T23:41:00.885Z",
+  "session": "codex-desktop-a79f19",
+  "seq": 8,
+  "harness": "codex-desktop",
+  "model": "desconhecido",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "feat/casa-nova-docker-macos",
+  "type": "session-end",
+  "summary": "Fila nº 1 cumprida: 12 dependências reverificadas com registro npm, OSV e audit; PR 96 da casa nova CI verde; Blog post e daily publicados.",
+  "refs": [],
+  "data": {}
+}

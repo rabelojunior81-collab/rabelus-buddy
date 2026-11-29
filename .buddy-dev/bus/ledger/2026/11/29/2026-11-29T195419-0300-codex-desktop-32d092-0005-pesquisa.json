@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "id": "2026-11-29T195419-0300-codex-desktop-32d092-0005",
+  "ts": "2026-11-29T19:54:19-03:00",
+  "utc": "2026-11-29T22:54:19.034Z",
+  "session": "codex-desktop-32d092",
+  "seq": 5,
+  "harness": "codex-desktop",
+  "model": "glm-5.3-flash:cloud",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "feat/casa-nova-docker-macos",
+  "type": "pesquisa",
+  "summary": "CI vermelha na main desde 16/11, causa confirmada: a reverificação das dependências venceu (verificado em 2026-10-15..17, prazo de 30 dias); os 493 testes passam; também há versões novas em 8 bibliotecas aguardando decisão (openai, anthropic, genai, i18next, acp-sdk, mxc, types-node, pi-tui)",
+  "refs": [],
+  "data": {}
+}

@@ -18,7 +18,7 @@
       "purpose": "SDK das rotas OpenAI: Responses e Chat Completions do OpenCode Go; Sign in with ChatGPT; API paga de reserva",
       "phase": "M0",
       "ficha": "docs/20-conhecimento/bibliotecas-do-nucleo.md",
-      "verifiedAt": "2026-10-16",
+      "verifiedAt": "2026-11-29",
       "approvedBy": "Pai, 2026-10-15 (SDKs definidos)"
     },
     {
@@ -30,7 +30,7 @@
       "purpose": "SDK da rota Messages (Anthropic) do OpenCode Go; API paga de reserva",
       "phase": "M0",
       "ficha": "docs/20-conhecimento/bibliotecas-do-nucleo.md",
-      "verifiedAt": "2026-10-16",
+      "verifiedAt": "2026-11-29",
       "approvedBy": "Pai, 2026-10-15 (SDKs definidos)"
     },
     {
@@ -42,7 +42,7 @@
       "purpose": "SDK da rota Google do OpenCode Go; API paga de reserva",
       "phase": "M0",
       "ficha": "docs/20-conhecimento/bibliotecas-do-nucleo.md",
-      "verifiedAt": "2026-10-16",
+      "verifiedAt": "2026-11-29",
       "approvedBy": "Pai, 2026-10-15 (SDKs definidos)"
     },
     {
@@ -54,7 +54,7 @@
       "purpose": "Catálogo de tradução pt-BR/en compartilhado entre CLI, Web e app",
       "phase": "M0",
       "ficha": "docs/20-conhecimento/bibliotecas-do-nucleo.md",
-      "verifiedAt": "2026-10-15",
+      "verifiedAt": "2026-11-29",
       "approvedBy": "Pai, 2026-10-15 (resposta 4: 'Além disso…', sem objeção ao i18next)"
     },
     {
@@ -66,7 +66,7 @@
       "purpose": "Candidata a biblioteca da TUI (em avaliação com ink, ADR 0016)",
       "phase": "depois do M0",
       "ficha": "docs/20-conhecimento/pi-agent.md",
-      "verifiedAt": "2026-10-16",
+      "verifiedAt": "2026-11-29",
       "approvedBy": "pendente (escolha da TUI, ADR 0016)"
     },
     {
@@ -78,7 +78,7 @@
       "purpose": "Candidata a biblioteca da TUI (em avaliação com pi-tui, ADR 0016)",
       "phase": "depois do M0",
       "ficha": "docs/20-conhecimento/bibliotecas-do-nucleo.md",
-      "verifiedAt": "2026-10-16",
+      "verifiedAt": "2026-11-29",
       "approvedBy": "pendente (escolha da TUI, ADR 0016)"
     },
     {
@@ -90,7 +90,7 @@
       "purpose": "Gate de tipos tsc --noEmit (decisão 8 da SPEC 0001)",
       "phase": "M0",
       "ficha": "docs/20-conhecimento/bibliotecas-do-nucleo.md",
-      "verifiedAt": "2026-10-15",
+      "verifiedAt": "2026-11-29",
       "approvedBy": "Pai, 2026-10-15 (decisão 8 = A)"
     },
     {
@@ -102,7 +102,7 @@
       "purpose": "Tipos dos módulos do Node para o tsc (linha 24, o piso)",
       "phase": "M0",
       "ficha": "docs/20-conhecimento/bibliotecas-do-nucleo.md",
-      "verifiedAt": "2026-10-15",
+      "verifiedAt": "2026-11-29",
       "approvedBy": "Pai, 2026-10-15 (decisão 8 = A)"
     },
     {
@@ -114,7 +114,7 @@
       "purpose": "Cliente ACP: conversar com os harnesses detectados (Claude Code, Codex, OpenCode, Copilot, Pi...) com permissões decididas pelo núcleo",
       "phase": "M1",
       "ficha": "docs/20-conhecimento/acp-registro-e-orquestradores.md",
-      "verifiedAt": "2026-10-17",
+      "verifiedAt": "2026-11-29",
       "approvedBy": "Pai, 2026-10-18 (\"Aprovados. Pode executar você\")"
     },
     {
@@ -126,7 +126,7 @@
       "purpose": "Par obrigatório do SDK do ACP; contrato tipado dos métodos da console (axioma T3)",
       "phase": "M1",
       "ficha": "docs/20-conhecimento/acp-registro-e-orquestradores.md",
-      "verifiedAt": "2026-10-17",
+      "verifiedAt": "2026-11-29",
       "approvedBy": "Pai, 2026-10-18 (\"Aprovados. Pode executar você\")"
     },
     {
@@ -138,7 +138,7 @@
       "status": "aprovada",
       "phase": "M2",
       "ficha": "docs/20-conhecimento/sandbox-e-permissoes.md",
-      "verifiedAt": "2026-10-25",
+      "verifiedAt": "2026-11-29",
       "approvedBy": "Pai, 2026-10-25 (\"Aceito a ADR 0019: a contenção fica com a biblioteca da Microsoft (MXC). Pode seguir para a próxima etapa.\"); antes, para o spike: Pai, 2026-10-25 (SPEC 0003)"
     },
     {
@@ -150,7 +150,7 @@
       "purpose": "Spike do M2.8: computador (contêiner) por agente, com os agentes por ACP; instalado só numa pasta separada fora do repositório, sem o app Spaces e sem QEMU",
       "phase": "M2 (spike M2.8)",
       "ficha": "docs/20-conhecimento/cua-computador-para-agentes.md",
-      "verifiedAt": "2026-10-25",
+      "verifiedAt": "2026-11-29",
       "approvedBy": "Pai, 2026-10-25 (\"Aprovo o teste do Cua (M2.8) nos limites propostos: só a biblioteca numa pasta separada, com o Docker que já tenho, sem o app Spaces, sem QEMU e sem mudar configurações do Windows. Abra a sessão nova e siga.\")"
     }
   ]

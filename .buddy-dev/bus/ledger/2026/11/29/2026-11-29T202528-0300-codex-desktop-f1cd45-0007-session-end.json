@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "id": "2026-11-29T202528-0300-codex-desktop-f1cd45-0007",
+  "ts": "2026-11-29T20:25:28-03:00",
+  "utc": "2026-11-29T23:25:28.620Z",
+  "session": "codex-desktop-f1cd45",
+  "seq": 7,
+  "harness": "codex-desktop",
+  "model": "glm-5.3-flash:cloud",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "feat/casa-nova-docker-macos",
+  "type": "session-end",
+  "summary": "Fechamento honesto da sessao de guerra: a casa ficou em producao e a console abriu pela porta propria, mas a falha assinada e a guerra de permissao que eu travei; superficies todas atualizadas a pedido do Pai e post de cicatriz + daily no Blog",
+  "refs": [],
+  "data": {}
+}

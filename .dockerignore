@@ -1,0 +1,8 @@
+node_modules
+workspace
+.git
+.codex
+.claude
+bionic
+visualizations
+*.log
