@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "id": "2026-11-29T204547-0300-codex-desktop-d8f7b2-0001",
+  "ts": "2026-11-29T20:45:47-03:00",
+  "utc": "2026-11-29T23:45:47.932Z",
+  "session": "codex-desktop-d8f7b2",
+  "seq": 1,
+  "harness": "codex-desktop",
+  "model": "desconhecido",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "feat/casa-nova-docker-macos",
+  "type": "session-start",
+  "summary": "Continuar o PR 96 da casa nova: abrir a console in-app, confirmar CI do PR e mergear quando estiver verde",
+  "refs": [],
+  "data": {}
+}
