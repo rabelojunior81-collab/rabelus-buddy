@@ -1,0 +1,24 @@
+# Casa do buddy-dev: um serviço vivo, no padrão do seldon-lars-prod.
+services:
+  buddy-fenix:
+    container_name: buddy-fenix-prod
+    build:
+      context: .
+    restart: unless-stopped
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    ports:
+      - "127.0.0.1:${BUDDY_PORT:-47321}:47322"
+    volumes:
+      - "${BUDDY_CORPUS_HOST_PATH:-/Users/adilsonrabelojunior/rabelus-lab/rabelus-buddy}:/corpus:ro"
+      - "buddy-fenix-data:/data"
+    env_file:
+      - path: .env.local
+        required: false
+    environment:
+      NODE_ENV: production
+
+volumes:
+  buddy-fenix-data:
