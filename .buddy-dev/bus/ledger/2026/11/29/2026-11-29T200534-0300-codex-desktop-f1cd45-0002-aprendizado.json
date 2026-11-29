@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "id": "2026-11-29T200534-0300-codex-desktop-f1cd45-0002",
+  "ts": "2026-11-29T20:05:34-03:00",
+  "utc": "2026-11-29T23:05:34.849Z",
+  "session": "codex-desktop-f1cd45",
+  "seq": 2,
+  "harness": "codex-desktop",
+  "model": "glm-5.3-flash:cloud",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "feat/casa-nova-docker-macos",
+  "type": "aprendizado",
+  "summary": "Casa em producao medida e explorada como usuario: buddy-fenix-prod saudavel (padrao do Seldon), console do produto usada no navegador real; a conversa de teste aparece nas duas instancias (estado do nucleo compartilhado); sem provedor a execucao para com motivo legivel (comportamento projetado); 0 harnesses no container como esperado",
+  "refs": [],
+  "data": {}
+}

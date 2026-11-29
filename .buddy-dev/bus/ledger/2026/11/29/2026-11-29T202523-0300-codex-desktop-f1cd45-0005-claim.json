@@ -1,0 +1,19 @@
+{
+  "v": 1,
+  "id": "2026-11-29T202523-0300-codex-desktop-f1cd45-0005",
+  "ts": "2026-11-29T20:25:23-03:00",
+  "utc": "2026-11-29T23:25:23.581Z",
+  "session": "codex-desktop-f1cd45",
+  "seq": 5,
+  "harness": "codex-desktop",
+  "model": "glm-5.3-flash:cloud",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "feat/casa-nova-docker-macos",
+  "type": "claim",
+  "summary": ".buddy-dev/MEMORY.md",
+  "refs": [],
+  "data": {
+    "expiresUtc": "2026-11-29T23:55:23.581Z",
+    "tookOverFrom": null
+  }
+}

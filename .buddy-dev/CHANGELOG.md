@@ -211,3 +211,7 @@ No macOS, o comando contido roda sem rede e o agente de fora não roda contido: 
 ### #0097 · 2026-11-29T195651-0300 · codex-desktop-32d092 · feat
 
 Casa nova: buddy-dev desperta completo no macOS (Codex), o Lab roda inteiro em Docker (suinte 493/493 e tipos verdes no node 26 linux/arm64) e a CI vermelha da main recebe causa confirmada: prazos de reverificacao das dependencias vencidos
+
+### #0098 · 2026-11-29T202407-0300 · codex-desktop-f1cd45 · docs
+
+Casa nova no macOS: despertar completo, servico buddy-fenix-prod em Docker no padrao do Seldon e console acessavel pela porta propria; falha de conduta gravada (a guerra da permissao) com liacao na LEARNING-CURVE
