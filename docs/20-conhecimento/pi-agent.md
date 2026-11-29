@@ -1,6 +1,6 @@
 # Pi (coding agent de Mario Zechner, hoje earendil-works)
 
-**Classe:** CONHECIMENTO · **Última verificação:** 2026-10-16T00:19:18-03:00 · **Estado:** vigente (reverificar no M1; o projeto publica quase todo dia)
+**Classe:** CONHECIMENTO · **Última verificação:** 2026-11-29T20:30:45-03:00 · **Estado:** vigente (reverificar no M1 e a cada 30 dias; o projeto publica quase todo dia)
 
 ## O que importa para o buddy
 
@@ -24,6 +24,10 @@
 
 **Não verificado:** suporte a i18n (nenhuma menção encontrada); se o `/login` cobre o Sign in with ChatGPT; formato das sessões em disco.
 
+## Reverificação da candidata à TUI (2026-11-29)
+
+`@earendil-works/pi-tui` 1.3.0 está sem aviso no OSV; a versão `latest` é 1.7.0 (MIT; Node ≥ 22.19). `ink` 8.0.0 continua a versão `latest` no npm. Fontes: registro npm e OSV.dev, 2026-11-29T20:30:45-03:00. As duas continuam propostas, sem instalação.
+
 ## Explicação
 
 Forkar significa assumir uma cópia do código e mantê-la para sempre. Com um projeto que publica versão nova quase todo dia, há duas saídas, e as duas custam:
@@ -40,6 +44,8 @@ Usar como dependência (sem fork) evita isso, mas cada pacote e cada dependênci
 - **Decidido (ADR 0016):** o Pi não é forkado e entra no M1 como agente plugável.
 
 ## Histórico de verificações
+
+- 2026-11-29T20:30:45-03:00 · buddy-dev (codex-desktop-a79f19) · reverificação de pi-tui e ink: versões, licenças e avisos; sem vulnerabilidade alta/crítica
 
 - 2026-10-15T17:18:32-03:00 · buddy-dev (claude-code-vs-code-7ebb05) · criação da ficha, para a pergunta do Pai sobre forkar o Pi
 - 2026-10-16T00:19:18-03:00 · buddy-dev (claude-code-vs-code-6265a4) · dependências do pi-tui e do ink; ADR 0016

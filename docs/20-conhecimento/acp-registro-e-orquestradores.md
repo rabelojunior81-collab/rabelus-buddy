@@ -1,6 +1,6 @@
 # ACP: registro oficial de agentes, SDK e o modelo do AionUi
 
-**Classe:** CONHECIMENTO · **Última verificação:** 2026-10-18T14:23:06-03:00 · **Estado:** vigente (reverificar a cada marco; o registro muda toda semana)
+**Classe:** CONHECIMENTO · **Última verificação:** 2026-11-29T20:30:45-03:00 · **Estado:** vigente (reverificar a cada marco e a cada 30 dias; o registro muda toda semana)
 
 ## O que importa para o buddy
 
@@ -55,6 +55,15 @@ O registro não diz como saber se um harness está instalado. O sinal é o execu
 - **Pelo nome do executável de cada CLI, ainda não vistos instalados (PROVÁVEL):** `gemini`, `goose`, `cursor-agent` (cursor), `qwen` (qwen-code), `kimi`, `amp` (amp-acp), `auggie`, `cline`, `droid` (factory-droid), `vibe` (mistral-vibe).
 - Entrada sem sinal aparece como não instalada. Quando um desses for instalado e não for achado, o sinal se corrige aqui, com teste.
 
+## Reverificação do SDK e do zod (2026-11-29)
+
+| Pacote | Registrada | `latest` no npm | Licença | Segurança | Decisão |
+|---|---:|---:|---|---|---|
+| `@agentclientprotocol/sdk` | 1.9.0 | 2.12.0 | Apache-2.0 | sem aviso no OSV | manter |
+| `zod` | 4.6.7 | 4.6.7 | MIT | sem aviso no OSV | manter |
+
+A mudança de linha do SDK é uma atualização por PR próprio. Fontes: registro npm e OSV.dev, 2026-11-29T20:30:45-03:00; `npm audit --package-lock-only`: 0 vulnerabilidade alta/crítica.
+
 ## Lacunas
 
 - ~~O Hermes não está no registro oficial; falta descobrir como integrá-lo.~~ Resolvido em 2026-10-18: `hermes acp`, pela tabela própria.
@@ -62,6 +71,8 @@ O registro não diz como saber se um harness está instalado. O sinal é o execu
 - O resumo de raciocínio e o fluxo dos agentes ACP vêm por `session/update`, e o formato precisa de leitura na especificação antes da SPEC fechar.
 
 ## Histórico
+
+- 2026-11-29T20:30:45-03:00 · buddy-dev (codex-desktop-a79f19) · reverificação do SDK do ACP e do zod: versões, licenças e avisos; sem vulnerabilidade alta/crítica
 
 - 2026-10-17T20:26:17-03:00 · buddy-dev (claude-code-vs-code-569aca) · criada na pesquisa do M1 (ordem C aprovada pelo Pai)
 - 2026-10-18T14:23:06-03:00 · buddy-dev (claude-code-vs-code-33be25) · distribuição medida, Hermes por ACP, tabela de sinais e checagem real do catálogo e da detecção (M1.1)

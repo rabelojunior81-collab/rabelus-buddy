@@ -1,6 +1,6 @@
 # Cua: um computador para os agentes
 
-**Classe:** CONHECIMENTO · **Última verificação:** 2026-10-25T17:42:59-03:00 · **Estado:** vigente · **Reverificar:** no início do spike e a cada 30 dias (o projeto publica quase todo dia)
+**Classe:** CONHECIMENTO · **Última verificação:** 2026-11-29T20:30:45-03:00 · **Estado:** vigente · **Reverificar:** a cada 30 dias (o projeto publica quase todo dia)
 
 ## O que importa para o buddy
 
@@ -49,3 +49,8 @@ Isso resolve de outro jeito o que a contenção por processo (MXC, [ADR 0019](..
   - o ritmo de releases (versão nova quase todo dia);
   - a prévia no Windows;
   - o binário nativo novo no núcleo, que é dependência a aprovar.
+
+
+## Reverificação do pacote (2026-11-29)
+
+`@trycua/cua` 0.9.0 continua sem aviso no OSV; a versão `latest` é 0.31.7 (MIT), publicada em 2026-11-29. Fonte: registro npm e OSV.dev, 2026-11-29T20:30:45-03:00. Como a dependência segue proposta e não instalada, não houve atualização de lockfile.
