@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "id": "2026-11-29T205043-0300-codex-desktop-d8f7b2-0006",
+  "ts": "2026-11-29T20:50:43-03:00",
+  "utc": "2026-11-29T23:50:43.117Z",
+  "session": "codex-desktop-d8f7b2",
+  "seq": 6,
+  "harness": "codex-desktop",
+  "model": "desconhecido",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "chore/pr96-registros",
+  "type": "erro",
+  "summary": "Tentei commit direto na main apos o merge; recusada pela protecao. Corrigi movendo o registro para branch e vou seguir por PR.",
+  "refs": [],
+  "data": {}
+}
