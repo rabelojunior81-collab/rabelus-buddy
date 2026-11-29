@@ -1,0 +1,18 @@
+{
+  "v": 1,
+  "id": "2026-11-29T205005-0300-codex-desktop-d8f7b2-0003",
+  "ts": "2026-11-29T20:50:05-03:00",
+  "utc": "2026-11-29T23:50:05.416Z",
+  "session": "codex-desktop-d8f7b2",
+  "seq": 3,
+  "harness": "codex-desktop",
+  "model": "desconhecido",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "main",
+  "type": "merge",
+  "summary": "PR #96: feat(casa-nova): despertar no macOS em Docker e correçao do binario",
+  "refs": [
+    "#96"
+  ],
+  "data": {}
+}
