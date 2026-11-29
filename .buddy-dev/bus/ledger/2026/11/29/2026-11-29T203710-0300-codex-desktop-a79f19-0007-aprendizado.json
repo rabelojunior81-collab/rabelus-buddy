@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "id": "2026-11-29T203710-0300-codex-desktop-a79f19-0007",
+  "ts": "2026-11-29T20:37:10-03:00",
+  "utc": "2026-11-29T23:37:10.670Z",
+  "session": "codex-desktop-a79f19",
+  "seq": 7,
+  "harness": "codex-desktop",
+  "model": "desconhecido",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "feat/casa-nova-docker-macos",
+  "type": "aprendizado",
+  "summary": "Superficies atualizadas: fila de dependencias cumprida, PR 96 verde; lote 0047-0049 destilado para a curva de aprendizado e changelog podado; cicatriz do compilador por plataforma registrada.",
+  "refs": [],
+  "data": {}
+}

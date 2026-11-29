@@ -8,18 +8,6 @@
 >
 > Tipos: `nascimento`, `ferramenta`, `doc`, `decisao`, `pesquisa`, `correcao`, `aprendizado`, `processo`.
 
-### #0047 · 2026-10-16T022302-0300 · claude-code-vs-code-fe93fb · feat
-
-M0.7b: CLI do agente (run com dono sob demanda e aprovação no terminal, resume, status, log, providers, login/logout por chave). bd surfaces passa a cobrar que toda sub-fase concluída esteja no CHANGELOG do produto e a última no Estado dos READMEs (lacuna de M0.6b–M0.7a corrigida).
-
-### #0048 · 2026-10-17T075059-0300 · claude-code-vs-code-fe93fb · feat
-
-M0.7c: auditoria por teste de segredos (critério 22, ponta a ponta, conferido por mutação) e do catálogo (critério 23); preços por modelo do Go; fumaça real do rbuddy run no Go registrada. M0.7 completa; M0.8 aguarda o Pai.
-
-### #0049 · 2026-10-17T083810-0300 · claude-code-vs-code-7307c7 · fix
-
-Auditoria real depois da falha no shell do Pai: login do ChatGPT quebrado na OpenAI real (ext_agent_host_id), 403 tratado como efeito desconhecido, modelo gratuito cobrado, CLI com stack trace, dono eterno com ambiente velho — corrigidos; regra nova com mecanismo (ação do Pai exige ensaio, nunca por CLI).
-
 ### #0050 · 2026-10-17T090326-0300 · claude-code-vs-code-7307c7 · decisao
 
 Opção A aprovada pelo Pai: console web local servida pelo núcleo (ADR 0017); SPEC 0001 rev. 5 (escopo 19, critérios 26–30); plano revisado com M0.8 (console) e M0.9 (demonstração pela console, aglutinando testes reais); adendo no ROADMAP; ficha de assinaturas reverificada ao vivo.
@@ -210,8 +198,12 @@ No macOS, o comando contido roda sem rede e o agente de fora não roda contido: 
 
 ### #0097 · 2026-11-29T195651-0300 · codex-desktop-32d092 · feat
 
-Casa nova: buddy-dev desperta completo no macOS (Codex), o Lab roda inteiro em Docker (suinte 493/493 e tipos verdes no node 26 linux/arm64) e a CI vermelha da main recebe causa confirmada: prazos de reverificacao das dependencias vencidos
+Casa nova: buddy-dev desperta completo no macOS (Codex), o Lab roda inteiro em Docker (suíte 493/493 e tipos verdes no node 26 linux/arm64) e a CI vermelha da main recebe causa confirmada: prazos de reverificacao das dependencias vencidos
 
 ### #0098 · 2026-11-29T202407-0300 · codex-desktop-f1cd45 · docs
 
 Casa nova no macOS: despertar completo, servico buddy-fenix-prod em Docker no padrao do Seldon e console acessavel pela porta propria; falha de conduta gravada (a guerra da permissao) com liacao na LEARNING-CURVE
+
+### #0099 · 2026-11-29T203657-0300 · codex-desktop-a79f19 · fix
+
+Dependências reverificadas ao vivo (versão, licença, segurança); suíte 493/493; audit 0 alta/crítica; CI do PR 96 da casa nova verde. Novas versões ficam para PR próprio.
