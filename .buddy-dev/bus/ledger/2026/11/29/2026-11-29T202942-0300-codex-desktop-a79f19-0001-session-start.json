@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "id": "2026-11-29T202942-0300-codex-desktop-a79f19-0001",
+  "ts": "2026-11-29T20:29:42-03:00",
+  "utc": "2026-11-29T23:29:42.359Z",
+  "session": "codex-desktop-a79f19",
+  "seq": 1,
+  "harness": "codex-desktop",
+  "model": "desconhecido",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "feat/casa-nova-docker-macos",
+  "type": "session-start",
+  "summary": "Retomar o PR 96 da casa nova em Docker no macOS: corrigir a CI do PR e, se o PR ficar limpo, seguir a fila nº 1 de reverificacao das dependencias",
+  "refs": [],
+  "data": {}
+}
