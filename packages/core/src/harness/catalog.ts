@@ -158,3 +158,17 @@ export function detectHarnesses(home: string, env: NodeJS.ProcessEnv = process.e
   // Encontrados primeiro; dentro de cada grupo, a ordem do registro.
   return [...views.filter((v) => v.found), ...views.filter((v) => !v.found)];
 }
+
+export function readHostInventory(path: string, now = Date.now()) {
+  try {
+    const inventory = z.object({
+      at: z.number().int().positive(),
+      ids: z.array(z.string().max(64)).max(128),
+    }).parse(JSON.parse(readFileSync(path, 'utf8')));
+    if (inventory.at > now || now - inventory.at > 120_000) return { state: 'offline', at: inventory.at };
+    const known = new Set([...Object.keys(SIGNALS), ...OFF_REGISTRY.map((h) => h.id)]);
+    return { state: 'online', at: inventory.at, ids: [...new Set(inventory.ids.filter((id) => known.has(id)))] };
+  } catch {
+    return { state: 'offline' };
+  }
+}

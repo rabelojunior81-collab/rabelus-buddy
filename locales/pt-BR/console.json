@@ -86,6 +86,7 @@
       "planYes": "Uso do plano concedido.",
       "planNo": "O login não concedeu o uso do plano.",
       "error": "Login não concluído: {{code}}",
+      "continueLogin": "Continuar login no ChatGPT",
       "popup": "O navegador bloqueou a janela de login. Permita pop-ups para esta página e tente de novo.",
       "out": "Sem login.",
       "switch": "Trocar de conta"
@@ -243,6 +244,9 @@
       "threads": "Conversas",
       "agents": "Harnesses encontrados",
       "none": "Nenhuma conversa ainda.",
+      "noContainerAgents": "Nenhum agente instalado no contêiner.",
+      "macInventory": "Detectados no Mac às {{time}}",
+      "macOffline": "Inventário do Mac indisponível. Abra o Buddy pelo Finder.",
       "noAgents": "Nenhum harness encontrado neste computador.",
       "today": "Hoje",
       "yesterday": "Ontem",

@@ -23,7 +23,7 @@ import { buildModelCatalog, CATALOG_VERSION, measuredVision, type ModelCatalog }
 import { AttachmentError, loadAttachment, storeAttachment, type Attachment, type AttachmentFile } from './attachments.ts';
 import { dbPathFor, endpointFor } from './paths.ts';
 import { startConsole, type ConsoleServer } from './console.ts';
-import { detectHarnesses, readRegistry, refreshRegistry, type RegistryState } from './harness/catalog.ts';
+import { detectHarnesses, readHostInventory, readRegistry, refreshRegistry, type RegistryState } from './harness/catalog.ts';
 import { HarnessRefusal, launchFor, loginHarness, probeHarness, type LaunchSpec } from './harness/client.ts';
 import { describeSession, NeedsLogin, NoImageSupport, postureOption, promptTurn, type HarnessOption, type TurnResult } from './harness/session.ts';
 import { scrub } from './providers/adapters.ts';
@@ -623,7 +623,7 @@ export async function startOwner(home: string): Promise<Owner> {
     // Harnesses do registro oficial do ACP e da tabela própria, com o que está instalado (SPEC 0002, critérios 1 e 2).
     'harness.list': async (p) => {
       const reg = await registryNow(p.refresh === true);
-      return { registry: { source: reg.source, fetchedAt: reg.fetchedAt, version: reg.version, ...(reg.error ? { error: reg.error } : {}) }, harnesses: detectHarnesses(home, process.env) };
+      return { registry: { source: reg.source, fetchedAt: reg.fetchedAt, version: reg.version, ...(reg.error ? { error: reg.error } : {}) }, harnesses: detectHarnesses(home, process.env), ...(process.env.RBUDDY_HOST_INVENTORY ? { hostInventory: readHostInventory(process.env.RBUDDY_HOST_INVENTORY) } : {}) };
     },
     // Sonda de disponibilidade (SPEC 0002, critério 3): pronto, precisa de login ou falhou, com o motivo.
     // Lançamento que baixa código (npx, uvx) não roda aqui: espera a aprovação da primeira execução (critério 4).

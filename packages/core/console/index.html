@@ -1210,7 +1210,9 @@ document.addEventListener('keydown', (ev) => {
   else if (ev.key === 'Enter' && n) { ev.preventDefault(); chooseModel(mState.flat[mState.act]); }
 }, true);
 async function refreshAuth() {
-  const v = authView(await api('auth.chatgpt.status'), t);
+  const status = await api('auth.chatgpt.status');
+  const v = authView(status, t);
+  if (!status.pending && $('loginMsg').querySelector('a')) $('loginMsg').replaceChildren();
   $('chatgptState').textContent = v.text;
   $('login').textContent = t(v.loginKey);
   $('login').className = v.loginPrimary ? 'btn pri' : 'btn';
@@ -1257,7 +1259,16 @@ async function refreshAgents() {
   harnesses = r.harnesses.filter((h) => h.found);
   lastFeedKey = ''; // a conversa refaz os nomes dos harnesses (achado do ensaio: aparecia o id)
   $('agents').replaceChildren(...(harnesses.length ? harnesses.map((h) => el('div', { class: 'agent', title: h.description || h.name },
-    harnessIcon(h), h.name, el('span', { class: 'st', title: t('console.side.installed') }))) : [el('div', { class: 'day' }, t('console.side.noAgents'))]));
+    harnessIcon(h), h.name, el('span', { class: 'st', title: t('console.side.installed') }))) : [el('div', { class: 'day' }, t(r.hostInventory ? 'console.side.noContainerAgents' : 'console.side.noAgents'))]));
+  if (r.hostInventory) {
+    const info = r.hostInventory;
+    const label = info.at ? new Date(info.at).toLocaleTimeString(lang) : '';
+    $('agents').append(el('div', { class: 'day' }, t('console.side.' + (info.state === 'online' ? 'macInventory' : 'macOffline'), { time: label })));
+    for (const id of info.ids || []) {
+      const h = r.harnesses.find((item) => item.id === id);
+      $('agents').append(el('div', { class: 'agent' }, h ? harnessIcon(h) : null, h?.name || id));
+    }
+  }
   renderHome();
   renderHarnessPill();
 }
@@ -1582,7 +1593,8 @@ $('login').addEventListener('click', async () => {
   $('loginMsg').textContent = '';
   try {
     const { url } = await api('auth.chatgpt.start');
-    if (w) w.location.href = url; else { $('loginMsg').className = 'msg bad'; $('loginMsg').textContent = t('console.chatgpt.popup'); }
+    if (w) { w.opener = null; w.location.href = url; }
+    $('loginMsg').replaceChildren(el('a', { href: url, target: '_blank', rel: 'noopener noreferrer' }, t('console.chatgpt.continueLogin')));
   } catch (e) { if (w) w.close(); $('loginMsg').className = 'msg bad'; $('loginMsg').textContent = t('console.error', { message: e.message }); }
   void refreshAuth();
 });

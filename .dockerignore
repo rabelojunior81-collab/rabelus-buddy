@@ -6,3 +6,6 @@ workspace
 bionic
 visualizations
 *.log
+
+**/.env
+**/.env.*

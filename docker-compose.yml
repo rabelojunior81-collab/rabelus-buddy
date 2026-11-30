@@ -11,6 +11,7 @@ services:
       - no-new-privileges:true
     ports:
       - "127.0.0.1:${BUDDY_PORT:-47321}:47322"
+      - "127.0.0.1:1455:1456"
     volumes:
       - "${BUDDY_CORPUS_HOST_PATH:-/Users/adilsonrabelojunior/rabelus-lab/rabelus-buddy}:/corpus:ro"
       - "buddy-fenix-data:/data"
@@ -19,6 +20,10 @@ services:
         required: false
     environment:
       NODE_ENV: production
+      RBUDDY_IDLE_MS: "0"
+      RBUDDY_HOST_INVENTORY: /corpus/workspace/mac-harnesses.json
+      RBUDDY_CONSOLE_PORT: ${BUDDY_PORT:-47321}
+      RBUDDY_FIXED_LOGIN_PORT: "1"
 
 volumes:
   buddy-fenix-data:

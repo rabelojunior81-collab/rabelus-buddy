@@ -86,6 +86,7 @@
       "planYes": "Plan usage granted.",
       "planNo": "The sign-in did not grant plan usage.",
       "error": "Sign-in not completed: {{code}}",
+      "continueLogin": "Continue signing in to ChatGPT",
       "popup": "The browser blocked the sign-in window. Allow pop-ups for this page and try again.",
       "out": "Not signed in.",
       "switch": "Switch account"
@@ -243,6 +244,9 @@
       "threads": "Conversations",
       "agents": "Harnesses found",
       "none": "No conversations yet.",
+      "noContainerAgents": "No agents installed in the container.",
+      "macInventory": "Detected on the Mac at {{time}}",
+      "macOffline": "Mac inventory unavailable. Open Buddy from Finder.",
       "noAgents": "No harness found on this computer.",
       "today": "Today",
       "yesterday": "Yesterday",
