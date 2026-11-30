@@ -58,3 +58,16 @@ test('claim depois da primeira edição: não reprova, mas fica declarado como a
   assert.deepEqual(c.problems, []);
   assert.deepEqual(c.late, ['.buddy-dev/STATUS.md: claim às 2026-10-17T12:00:00-03:00, depois da primeira edição (2026-10-17T11:00:00-03:00)']);
 });
+
+// Achado de 2026-11-29: claim assumido de sessão vencida é gravado como `claim-takeover`, e o portão só
+// reconhecia `claim`. O pre-commit barrava quem tinha retomado um claim legítimo.
+test('claim assumido de sessão vencida (claim-takeover) vale como claim', () => {
+  const r = repo();
+  const ts = '2026-10-17T10:30:00-03:00';
+  put(r, { '.buddy-dev/bus/ledger/2026/10/17/20261017T103000-s-0001-claim-takeover.json': JSON.stringify({ v: 1, ts, utc: new Date(ts).toISOString(), session: 's', type: 'claim-takeover', summary: '.buddy-dev/STATUS.md', data: { tookOverFrom: 'outra' } }) });
+  commit(r, ts);
+  put(r, { '.buddy-dev/STATUS.md': 'b' });
+  commit(r, '2026-10-17T11:00:00-03:00');
+  const c = checkClaims(r, { base: 'main' });
+  assert.deepEqual(c.problems, []);
+});
