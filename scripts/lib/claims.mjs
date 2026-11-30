@@ -32,12 +32,12 @@ export function checkClaims(root, { base = 'origin/main' } = {}) {
 
   // Claims do ledger trazidos pela branch (commitados ou ainda na árvore).
   const claims = new Map();
-  for (const f of changed.filter((x) => /^\.buddy-dev\/bus\/ledger\/.+-claim\.json$/.test(x))) {
+  for (const f of changed.filter((x) => /^\.buddy-dev\/bus\/ledger\/.+-claim(-takeover)?\.json$/.test(x))) {
     const p = join(root, f);
     if (!existsSync(p)) continue;
     try {
       const e = JSON.parse(readFileSync(p, 'utf8'));
-      if (e.type !== 'claim' || !e.summary) continue;
+      if (!['claim', 'claim-takeover'].includes(e.type) || !e.summary) continue; // takeover = claim assumido de sessão vencida (bus.mjs)
       const prev = claims.get(e.summary);
       if (!prev || Date.parse(e.utc ?? e.ts) < Date.parse(prev.utc ?? prev.ts)) claims.set(e.summary, e);
     } catch { /* entrada ilegível não vale como claim */ }

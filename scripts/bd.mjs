@@ -11,7 +11,7 @@ import { checkBlogDelivery, blogDir } from './lib/blog.mjs';
 import { surfaceGaps, syncStatusMain, statusMainLag } from './lib/surfaces.mjs';
 import { checkDeps, latestVersions } from './lib/deps.mjs';
 import { testGuard } from './lib/testguard.mjs';
-import { classifyBranches, pruneBranches, mergeReadiness } from './lib/branches.mjs';
+import { classifyBranches, pruneBranches, mergeReadiness, syncMainAfterMerge } from './lib/branches.mjs';
 import { checkValidations } from './lib/validacoes.mjs';
 import { scheduledRuns, scheduledVerdicts } from './lib/rotinas.mjs';
 import { ciPlan, changedFiles } from './lib/ciplan.mjs';
@@ -346,10 +346,9 @@ const commands = {
       return;
     }
     execFileSync('gh', ['pr', 'merge', n, '--merge', '--subject', `Merge #${n}: ${pr.title} (CI verde)`], { cwd: r, stdio: 'inherit' });
-    git(r, 'checkout', '-q', 'main');
-    git(r, 'pull', '-q', '--ff-only');
+    const sync = syncMainAfterMerge(r);
     if (currentSession(r)) logEvent(r, { type: 'merge', summary: `PR #${n}: ${pr.title}`, refs: [`#${n}`] });
-    console.log(`mergeado: PR #${n} → main ${git(r, 'rev-parse', '--short', 'HEAD')}`);
+    console.log(`mergeado: PR #${n} → main ${sync.head}${sync.mode === 'detach' ? ` (worktree secundário: HEAD solto na origin/main; a main fica em ${sync.mainEm})` : ''}`);
     await commands.prune();
   },
 

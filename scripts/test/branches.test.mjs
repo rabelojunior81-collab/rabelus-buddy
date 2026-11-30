@@ -4,7 +4,7 @@ import { mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { execFileSync } from 'node:child_process';
-import { classifyBranches, pruneBranches, mergeReadiness } from '../lib/branches.mjs';
+import { classifyBranches, pruneBranches, mergeReadiness, syncMainAfterMerge } from '../lib/branches.mjs';
 
 let origin, repo;
 const DAY = 86_400_000;
@@ -19,6 +19,11 @@ function commitAt(iso, file) {
   execFileSync('git', ['-c', 'user.name=t', '-c', 'user.email=t@t', 'commit', '-q', '-m', file], {
     cwd: repo, env: { ...process.env, GIT_AUTHOR_DATE: iso, GIT_COMMITTER_DATE: iso },
   });
+}
+function commitIn(dir, file) {
+  writeFileSync(join(dir, file), file);
+  git(dir, 'add', '-A');
+  git(dir, 'commit', '-q', '-m', file);
 }
 const by = (list, name) => list.find((b) => b.name === name);
 
@@ -114,4 +119,50 @@ test('mergeReadiness: check pulado de propósito não trava o merge; falha, pend
   assert.match(mergeReadiness({ ...base, statusCheckRollup: [{ conclusion: 'SUCCESS' }, { conclusion: 'SKIPPED' }, { conclusion: 'FAILURE' }] }).join(), /checagens/);
   assert.match(mergeReadiness({ ...base, statusCheckRollup: [{ conclusion: 'SUCCESS' }, { conclusion: 'CANCELLED' }] }).join(), /checagens/);
   assert.match(mergeReadiness({ ...base, statusCheckRollup: [{ conclusion: 'SKIPPED' }, { conclusion: 'SKIPPED' }] }).join(), /checagens/);
+});
+
+// Achado de 2026-11-29: `bd merge` mergeava o PR e falhava no `git checkout main` quando a sessão morava num
+// worktree secundário (a main fica presa ao worktree principal): sem registro de merge e sem prune.
+function mergeNaOrigin(branch, n) {
+  const tmp = join(repo, '..', `clone-merge-${n}`);
+  execFileSync('git', ['clone', '-q', origin, tmp], { stdio: 'ignore' });
+  git(tmp, 'merge', '-q', '--no-ff', '-m', `Merge #${n}`, `origin/${branch}`);
+  git(tmp, 'push', '-q', 'origin', 'main');
+}
+
+test('depois do merge, em worktree secundário: solta o HEAD na origin/main, remove a branch local e não toca a main do outro worktree', () => {
+  git(repo, 'checkout', '-q', 'main');
+  const wt = join(repo, '..', 'wt-sessao');
+  git(repo, 'worktree', 'add', '-q', '-b', 'feat/da-sessao', wt, 'main');
+  commitIn(wt, 'sessao.txt');
+  git(wt, 'push', '-q', '-u', 'origin', 'feat/da-sessao');
+  mergeNaOrigin('feat/da-sessao', 50);
+  const mainAntes = git(repo, 'rev-parse', 'main');
+  const r = syncMainAfterMerge(wt);
+  assert.equal(r.mode, 'detach');
+  assert.equal(git(wt, 'rev-parse', 'HEAD'), git(wt, 'rev-parse', 'origin/main'));
+  assert.equal(git(wt, 'branch', '--show-current'), '');
+  assert.equal(git(repo, 'branch', '--list', 'feat/da-sessao'), '');
+  assert.equal(git(repo, 'rev-parse', 'main'), mainAntes, 'a main do worktree principal fica como estava');
+  assert.equal(git(repo, 'branch', '--show-current'), 'main');
+});
+
+test('depois do merge, no worktree que pode ter a main: faz checkout da main e avança por fast-forward', () => {
+  git(repo, 'checkout', '-q', 'feat/com-pr');
+  mergeNaOrigin('feat/com-pr', 51);
+  const r = syncMainAfterMerge(repo);
+  assert.equal(r.mode, 'checkout');
+  assert.equal(git(repo, 'branch', '--show-current'), 'main');
+  assert.equal(git(repo, 'rev-parse', 'HEAD'), git(repo, 'rev-parse', 'origin/main'));
+});
+
+test('depois do merge, em worktree secundário com a branch NÃO mergeada: não remove a branch (nada se perde)', () => {
+  git(repo, 'checkout', '-q', 'main');
+  const wt = join(repo, '..', 'wt-nao-mergeada');
+  git(repo, 'worktree', 'add', '-q', '-b', 'feat/nao-mergeada', wt, 'main');
+  commitIn(wt, 'pendente.txt');
+  const r = syncMainAfterMerge(wt);
+  assert.equal(r.mode, 'detach');
+  assert.equal(r.branchRemoved, false);
+  assert.notEqual(git(repo, 'branch', '--list', 'feat/nao-mergeada'), '');
 });

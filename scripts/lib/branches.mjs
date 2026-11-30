@@ -146,3 +146,24 @@ export function mergeReadiness(pr) {
   else if (!checks.every((c) => ['SUCCESS', 'SKIPPED'].includes(c.conclusion ?? c.state)) || !checks.some((c) => (c.conclusion ?? c.state) === 'SUCCESS')) problems.push('checagens de CI não estão todas verdes');
   return problems;
 }
+
+// Fim do `bd merge`: deixa este worktree na main atualizada, sem pisar em nenhum outro.
+// A main só pode estar em um worktree por vez. Se ela é de outro worktree (sessão em worktree secundário),
+// não há checkout: o HEAD é solto na origin/main e a branch local do PR sai com `-d` (só se mergeada; nada se perde).
+export function syncMainAfterMerge(root, { main = 'main', remote = 'origin' } = {}) {
+  git(root, 'fetch', '-q', remote);
+  const dono = worktreeOf(root, main);
+  if (!dono || resolve(dono) === resolve(root)) {
+    git(root, 'checkout', '-q', main);
+    git(root, 'pull', '-q', '--ff-only');
+    return { mode: 'checkout', head: git(root, 'rev-parse', '--short', 'HEAD') };
+  }
+  const atual = tryGit(root, 'branch', '--show-current') || null;
+  const alvo = `${remote}/${main}`;
+  git(root, 'checkout', '-q', '--detach', alvo);
+  let branchRemoved = false;
+  if (atual && atual !== main && tryGit(root, 'merge-base', '--is-ancestor', atual, alvo) !== null) {
+    branchRemoved = tryGit(root, 'branch', '-d', atual) !== null;
+  }
+  return { mode: 'detach', head: git(root, 'rev-parse', '--short', 'HEAD'), branch: atual, branchRemoved, mainEm: dono };
+}
