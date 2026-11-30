@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "id": "2026-11-29T230419-0300-opencode-tui-a0a6e9-0017",
+  "ts": "2026-11-29T23:04:19-03:00",
+  "utc": "2026-11-30T02:04:19.321Z",
+  "session": "opencode-tui-a0a6e9",
+  "seq": 17,
+  "harness": "opencode-tui",
+  "model": "deepseek-v4.1-flash",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "fix/surfaces-ignora-bastidor",
+  "type": "decisao",
+  "summary": "bd status-main passa a pegar o claim do STATUS sozinho (devolve se não houver mudança): um passo corrige a linha da main, sem claim manual. A regra de que cada PR com mudança real leve a main do STATUS continua; o atrito de claim manual é que a fazia ficar para trás. Ensaio real: rodou no repositório e atualizou main e contagem",
+  "refs": [],
+  "data": {}
+}
