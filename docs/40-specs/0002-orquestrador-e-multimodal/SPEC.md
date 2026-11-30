@@ -194,3 +194,7 @@ Percentual de permissões resolvidas por política e por humano; tempo até o pr
 1. **Aprovar esta SPEC e o protótipo visual** (paleta oliva, vidro, layout).
 2. **Aprovar as dependências** `@agentclientprotocol/sdk@1.9.0` e `zod@4.6.7` (protocolo de dependências).
 3. **Cor do Buddy:** o teal `#3fb8a8` é a cor de identidade do Buddy Fenix no Blog. A console do produto passa a ser verde-oliva. Recomendação: separar os dois, com o teal só para a identidade do buddy-dev e o oliva para o produto.
+
+### Aplicação dos critérios 2 e 16 ao Docker no Mac (PR #98)
+
+A abertura pelo Finder emite um bilhete novo para o navegador padrão. O retorno de login do ChatGPT chega ao núcleo por uma porta publicada somente no loopback do Mac. Se o navegador bloquear a nova janela, a console oferece o link da autorização em curso. O inventário local usa os mesmos sinais do núcleo, inclui data da leitura e é atualizado enquanto o acompanhamento no Mac estiver ativo. A interface identifica os agentes do host e o estado da leitura. Somente agentes sondáveis no ambiente de execução entram no seletor. Fechar o acompanhamento não encerra o serviço nem a sessão.

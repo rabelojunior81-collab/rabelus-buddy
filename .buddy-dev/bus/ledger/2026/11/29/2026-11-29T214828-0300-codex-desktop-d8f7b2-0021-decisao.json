@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "id": "2026-11-29T214828-0300-codex-desktop-d8f7b2-0021",
+  "ts": "2026-11-29T21:48:28-03:00",
+  "utc": "2026-11-30T00:48:28.638Z",
+  "session": "codex-desktop-d8f7b2",
+  "seq": 21,
+  "harness": "codex-desktop",
+  "model": "desconhecido",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "chore/sessao-registros",
+  "type": "decisao",
+  "summary": "PR #98 única, solicitada pelo Pai. Critérios: abrir a console por bilhete novo no navegador padrão do Mac; publicar o retorno OAuth exclusivamente no loopback do host; exibir inventário do Mac datado e separado dos agentes executáveis no Docker. O inventário não recebe comandos nem lê credenciais.",
+  "refs": [],
+  "data": {}
+}
