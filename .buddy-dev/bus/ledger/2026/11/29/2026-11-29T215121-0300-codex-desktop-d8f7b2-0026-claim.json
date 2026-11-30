@@ -1,0 +1,19 @@
+{
+  "v": 1,
+  "id": "2026-11-29T215121-0300-codex-desktop-d8f7b2-0026",
+  "ts": "2026-11-29T21:51:21-03:00",
+  "utc": "2026-11-30T00:51:21.667Z",
+  "session": "codex-desktop-d8f7b2",
+  "seq": 26,
+  "harness": "codex-desktop",
+  "model": "desconhecido",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "chore/sessao-registros",
+  "type": "claim",
+  "summary": "CHANGELOG.md",
+  "refs": [],
+  "data": {
+    "expiresUtc": "2026-11-30T01:21:21.667Z",
+    "tookOverFrom": null
+  }
+}

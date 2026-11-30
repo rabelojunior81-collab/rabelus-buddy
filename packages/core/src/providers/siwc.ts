@@ -157,7 +157,7 @@ export async function startLogin({ home, endpoints = SIWC_ENDPOINTS, port = DEFA
   const server = http.createServer();
   let bound: number;
   try { bound = await listen(server, port); } catch (e) {
-    if ((e as NodeJS.ErrnoException).code !== 'EADDRINUSE' || port === 0) throw e;
+    if ((e as NodeJS.ErrnoException).code !== 'EADDRINUSE' || port === 0 || process.env.RBUDDY_FIXED_LOGIN_PORT === '1') throw e;
     bound = await listen(server, 0);
   }
   const redirectUri = `http://127.0.0.1:${bound}/auth/callback`;

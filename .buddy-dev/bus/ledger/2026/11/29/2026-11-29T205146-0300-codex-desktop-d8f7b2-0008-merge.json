@@ -1,0 +1,18 @@
+{
+  "v": 1,
+  "id": "2026-11-29T205146-0300-codex-desktop-d8f7b2-0008",
+  "ts": "2026-11-29T20:51:46-03:00",
+  "utc": "2026-11-29T23:51:46.492Z",
+  "session": "codex-desktop-d8f7b2",
+  "seq": 8,
+  "harness": "codex-desktop",
+  "model": "desconhecido",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "main",
+  "type": "merge",
+  "summary": "PR #97: chore(pr96): registros e surfaces do merge",
+  "refs": [
+    "#97"
+  ],
+  "data": {}
+}

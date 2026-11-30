@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "id": "2026-11-29T215305-0300-codex-desktop-d8f7b2-0032",
+  "ts": "2026-11-29T21:53:05-03:00",
+  "utc": "2026-11-30T00:53:05.688Z",
+  "session": "codex-desktop-d8f7b2",
+  "seq": 32,
+  "harness": "codex-desktop",
+  "model": "desconhecido",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "chore/sessao-registros",
+  "type": "medicao",
+  "summary": "Suíte de 494 testes e tipos verdes no Mac. Abertura no Chrome pelo atalho ensaiada, cinco agentes visíveis nos dois navegadores. Condução interativa confirmada nos ajustes do Codex. Login pessoal fica pendente; callback de recusa testado no Docker real.",
+  "refs": [],
+  "data": {}
+}

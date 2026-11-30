@@ -1,0 +1,9 @@
+# Descoberta dos agentes do Mac pelo Buddy em Docker
+
+Em 29/11/2026, o detector de executáveis do Buddy encontrou Claude, Codex, OpenCode, Copilot e Hermes no PATH do Mac. A chamada de leitura `harness.list` ao núcleo em `buddy-fenix-prod` retornou 47 entradas (46 do registro em cache e Hermes), com zero instalações detectadas. O executável do Ollama também está no Mac. O provedor Ollama Cloud usa uma conexão própria.
+
+O [catálogo](../../../packages/core/src/harness/catalog.ts) procura sinais no PATH do processo. A [console](../../../packages/core/console/index.html) exibe os itens que esse processo encontrou. O [Compose](../../../docker-compose.yml) monta o corpus e o volume de dados. A ponte encaminha conexões à console. O [plano do M1](../../50-planos/m1/PLANO.md) cobre a detecção e a sonda no ambiente do núcleo. O fluxo de inventário do Mac com o núcleo no Docker está pendente.
+
+**Proposta para decisão do Pai.** Preservar o serviço Docker. Um componente local iniciado com o Buddy coleta apenas os identificadores conhecidos dos agentes no Mac e comunica o inventário por um canal restrito. A console mostra a origem e a última atualização, sinaliza desconexão e só habilita execução após a sonda e as aprovações aplicáveis. O componente de inventário dispensa leitura de credenciais e acesso ao soquete do Docker. A operação nativa do núcleo no Mac é uma alternativa com outra implantação.
+
+**Critérios para o ensaio.** Com o Docker ativo, comparar a lista na console com o detector do Mac. Simular remoção e reaparecimento de um agente e interrupção do inventário. Confirmar que um agente apenas detectado não pode ser executado como se estivesse pronto. A execução no host requer definição própria de permissões e contenção. O acesso à console e o retorno do login do ChatGPT são verificações separadas.

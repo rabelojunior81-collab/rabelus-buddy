@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "id": "2026-11-29T210909-0300-codex-desktop-d8f7b2-0010",
+  "ts": "2026-11-29T21:09:09-03:00",
+  "utc": "2026-11-30T00:09:09.257Z",
+  "session": "codex-desktop-d8f7b2",
+  "seq": 10,
+  "harness": "codex-desktop",
+  "model": "desconhecido",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "chore/sessao-registros",
+  "type": "decisao",
+  "summary": "Limpeza solicitada pelo Pai na sessão aberta. Restaurar os quatro diretórios originais do navegador somente nos destinos ausentes, desfazer a exceção de acesso criada na tentativa anterior e retirar os resíduos identificados. Sincronizar na branch atual. O encerramento desta sessão depende de ordem expressa do Pai.",
+  "refs": [],
+  "data": {}
+}

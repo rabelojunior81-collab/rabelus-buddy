@@ -153,3 +153,13 @@ test('harness.list pelo núcleo e pela console; ícone servido como imagem isola
   assert.equal((await get('/icons/harness/..%2Fconsole.svg')).status, 404, 'sem atravessar pastas');
   await fake.close();
 });
+
+test('inventário do host aceita apenas sinais conhecidos e distingue leitura vencida de ausência', async () => {
+  const { readHostInventory } = await import('../src/harness/catalog.ts');
+  const path = join(tempHome(), 'host.json');
+  const now = Date.now();
+  assert.deepEqual(readHostInventory(path, now), { state: 'offline' });
+  writeFileSync(path, JSON.stringify({ at: now, ids: ['codex-acp', 'hermes', 'inventado', 'hermes'] }));
+  assert.deepEqual(readHostInventory(path, now), { state: 'online', at: now, ids: ['codex-acp', 'hermes'] });
+  assert.deepEqual(readHostInventory(path, now + 180_000), { state: 'offline', at: now });
+});

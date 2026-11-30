@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "id": "2026-11-29T214705-0300-codex-desktop-d8f7b2-0018",
+  "ts": "2026-11-29T21:47:05-03:00",
+  "utc": "2026-11-30T00:47:05.165Z",
+  "session": "codex-desktop-d8f7b2",
+  "seq": 18,
+  "harness": "codex-desktop",
+  "model": "desconhecido",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "chore/sessao-registros",
+  "type": "medicao",
+  "summary": "Descoberta no Mac e no Docker: a tabela de sinais encontrou claude, codex, opencode, copilot e hermes no PATH do Mac. A chamada real harness.list ao núcleo no contêiner devolveu 47 entradas e zero instalações. A ponte do Compose só encaminha a conexão da console. A proposta para inventário do host aguarda decisão de arquitetura.",
+  "refs": [],
+  "data": {}
+}

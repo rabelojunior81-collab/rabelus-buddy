@@ -20,6 +20,6 @@ USER node
 EXPOSE 47321
 
 HEALTHCHECK --interval=15s --timeout=5s --start-period=15s --retries=3 \
-  CMD node -e "fetch('http://127.0.0.1:47321/').then((r) => process.exit(0)).catch(() => process.exit(1))"
+  CMD node -e "fetch('http://127.0.0.1:' + (process.env.RBUDDY_CONSOLE_PORT || 47321) + '/').then((r) => process.exit(0)).catch(() => process.exit(1))"
 
 CMD ["sh", "-c", "node scripts/docker/bridge.mjs & exec node scripts/docker/house.mjs"]
