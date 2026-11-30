@@ -286,3 +286,7 @@ Formato de uma lição: **o que aconteceu → por que importa → o que mudou (m
 ## lote #0050-#0050
 
 O Pai aprovou a console web servida pelo núcleo para demonstrar o M0. A validação da navegação precisa ocorrer na interface que ele usa.
+
+## lote #0051-#0051
+
+A rota e o esforço pertencem à execução. No ensaio da console, a conexão da conta e a disponibilidade de cada executor também foram conferidas separadamente.

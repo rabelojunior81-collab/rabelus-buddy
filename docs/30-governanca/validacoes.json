@@ -1011,6 +1011,23 @@
       "estado": "pendente",
       "origem": "spike do Cua em 2026-10-25",
       "explicacao": "O teste mostrou que o Cua, no computador do Pai, protege os arquivos e o resto da máquina: cada agente roda num computador próprio, sem ver as pastas do Pai, e o trabalho volta por cópia, pronto para o Pai aprovar o que mudou. O que ele não faz no Windows é controlar a internet do agente: lá dentro ela fica livre, e nem a regra do Cua nem o intermediário do Buddy chegam ao contêiner sem mudar o Windows. Opções: (1) adotar assim: o agente age como num computador comum, com a internet dele, e o Buddy só controla o que entra e o que sai em arquivos (o que vaza, no pior caso, são os arquivos copiados e a chave do modelo daquela execução); (2) antes de decidir, testar uma rede controlada dentro do próprio Docker: um contêiner pequeno do Buddy como único caminho para a internet, sem mudar o Windows; (3) não adotar agora e seguir com a contenção atual. Recomendo a 2, por ser um teste curto e dentro dos mesmos limites; se não der, a 1 com o aviso claro."
+    },
+    {
+      "id": "chatgpt-no-docker-do-mac",
+      "descricao": "Conectar a conta do ChatGPT pela console em Docker no Mac",
+      "quem": "pai",
+      "tipo": "acao",
+      "onde": [
+        "Console no navegador interno do Codex"
+      ],
+      "como": "Nos ajustes da console, escolher Entrar com o ChatGPT e autorizar a conta na página do provedor. Conferir o estado Conectado ao voltar.",
+      "ensaio": "docs/registros/2026-11-29T215232-0300-ensaio-da-console-em-docker-no-mac/README.md",
+      "mecanismo": {
+        "teste": "packages/core/test/siwc.test.ts"
+      },
+      "estado": "pendente",
+      "explicacao": "O retorno do navegador já chega ao Buddy no Docker. A autorização pessoal confirma que o provedor concedeu acesso à conta e que a console passa a mostrar a conexão. Você pode adiar e continuar usando os outros provedores.",
+      "origem": "Uso real do Pai no macOS, 2026-11-29"
     }
   ]
 }

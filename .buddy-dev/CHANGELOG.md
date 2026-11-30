@@ -8,10 +8,6 @@
 >
 > Tipos: `nascimento`, `ferramenta`, `doc`, `decisao`, `pesquisa`, `correcao`, `aprendizado`, `processo`.
 
-### #0051 · 2026-10-17T091458-0300 · claude-code-vs-code-7307c7 · feat
-
-M0.8a: esforço de raciocínio por rota (com repetição sem ele se recusado), rota por execução, conversa contínua, chaves/provedores/login do ChatGPT pelo núcleo; campos omitidos da prévia do SIWC atualizados.
-
 ### #0052 · 2026-10-17T094540-0300 · claude-code-vs-code-7307c7 · feat
 
 M0.8: console web local (chat com esforço, provedor, aprovações, conversa contínua, chaves, login do ChatGPT, consumo, Retomar; pt-BR/en; celular), aberta por abrir-rabelus-buddy.cmd; ensaiada na máquina do Pai, que acompanhou e corrigiu o layout; nove defeitos achados e corrigidos com teste.
@@ -207,3 +203,7 @@ Dependências reverificadas ao vivo (versão, licença, segurança); suíte 493/
 ### #0100 · 2026-11-29T211020-0300 · codex-desktop-d8f7b2 · fix
 
 Restauração do perfil do navegador no Mac e limpeza dos resíduos da sessão. Estado, memória e diário sincronizados com a retomada.
+
+### #0101 · 2026-11-29T215305-0300 · codex-desktop-d8f7b2 · fix
+
+Console em Docker no Mac: atalho autenticado, inventário dos agentes locais e retorno do login do ChatGPT.

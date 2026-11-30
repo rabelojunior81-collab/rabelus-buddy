@@ -1,0 +1,19 @@
+{
+  "v": 1,
+  "id": "2026-11-29T215305-0300-codex-desktop-d8f7b2-0031",
+  "ts": "2026-11-29T21:53:05-03:00",
+  "utc": "2026-11-30T00:53:05.426Z",
+  "session": "codex-desktop-d8f7b2",
+  "seq": 31,
+  "harness": "codex-desktop",
+  "model": "desconhecido",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "chore/sessao-registros",
+  "type": "claim",
+  "summary": "docs/30-governanca/validacoes.json",
+  "refs": [],
+  "data": {
+    "expiresUtc": "2026-11-30T01:23:05.426Z",
+    "tookOverFrom": null
+  }
+}
