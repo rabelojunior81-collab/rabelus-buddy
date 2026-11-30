@@ -147,6 +147,17 @@ export function syncStatusMain(root, { base = 'origin/main', session, warnings =
 }
 
 // 4. A `main` registrada no STATUS fica no máximo 1 commit de primeiro pai atrás da base.
+//    Só contam os commits que mudam algo além do bastidor da casa (ledger, diário, CHANGELOG e LEARNING-CURVE
+//    do .buddy-dev): registro não muda o estado do produto que o STATUS descreve (achado de 2026-11-29: um PR
+//    reprovou por causa de um merge que só trazia ledger). Commit sem arquivo, de código ou misto conta.
+const BASTIDOR = /^\.buddy-dev\/(bus\/ledger\/|diario\/|CHANGELOG\.md$|LEARNING-CURVE\.md$)/;
+function commitsSubstantivos(root, hash, baseRef) {
+  const lista = (tryGit(root, 'rev-list', '--first-parent', `${hash}..${baseRef}`) ?? '').split('\n').filter(Boolean);
+  return lista.filter((c) => {
+    const arquivos = (tryGit(root, '-c', 'core.quotePath=false', 'diff', '--name-only', `${c}^1`, c) ?? '').split('\n').filter(Boolean);
+    return !arquivos.length || !arquivos.every((f) => BASTIDOR.test(f));
+  }).length;
+}
 export function statusMainLag(root, { statusText, base = 'origin/main' } = {}) {
   const text = statusText ?? (existsSync(join(root, '.buddy-dev/STATUS.md')) ? read(root, '.buddy-dev/STATUS.md') : '');
   const hash = text.match(/\|\s*`main`\s*\|\s*`([0-9a-f]{7,40})`/)?.[1];
@@ -159,7 +170,7 @@ export function statusMainLag(root, { statusText, base = 'origin/main' } = {}) {
   // Na main, logo depois de um merge, o próprio merge não conta (ele não pode citar a si mesmo): a medida
   // parte do primeiro pai, a mesma base que o PR enxergou (lacuna de 2026-10-18: a CI da main reprovava todo merge).
   if (baseRef === tryGit(root, 'rev-parse', 'HEAD') && tryGit(root, 'rev-parse', '--verify', '-q', 'HEAD^2')) baseRef = tryGit(root, 'rev-parse', 'HEAD^1') ?? baseRef;
-  const lag = Number(tryGit(root, 'rev-list', '--first-parent', '--count', `${hash}..${baseRef}`) ?? 0);
+  const lag = commitsSubstantivos(root, hash, baseRef);
   return { lag, problem: lag > 1 ? `STATUS: main \`${hash}\` está ${lag} commit(s) de primeiro pai atrás de ${base}; atualize o STATUS` : null };
 }
 

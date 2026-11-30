@@ -100,6 +100,26 @@ test('STATUS na main logo depois do merge: o próprio merge não conta; a regra 
   assert.match(lag(mA).problem, /2 commit\(s\) de primeiro pai atrás/, 'dois de atraso continuam reprovados');
 });
 
+// Achado de 2026-11-29: um PR só de documento reprovou na CI porque a main do STATUS estava 2 merges atrás,
+// e um deles (#99) só trazia registro do ledger. Bastidor não muda o estado do produto que o STATUS descreve.
+test('STATUS atrasado só por merges de bastidor (ledger, diário, CHANGELOG e LEARNING-CURVE do .buddy-dev) não é lacuna; código e commit misto contam', () => {
+  const put = (r, files) => { for (const [p, c] of Object.entries(files)) { mkdirSync(dirname(join(r, p)), { recursive: true }); writeFileSync(join(r, p), c); } };
+  const r = repo({ 'a.txt': '1' });
+  const m0 = commit(r, '2026-10-15T01:00:00-03:00');
+  put(r, { '.buddy-dev/bus/ledger/2026/10/15/x-claim.json': '{}' });
+  commit(r, '2026-10-15T02:00:00-03:00');
+  put(r, { '.buddy-dev/diario/2026-10-15.md': 'd', '.buddy-dev/CHANGELOG.md': 'c', '.buddy-dev/LEARNING-CURVE.md': 'l' });
+  commit(r, '2026-10-15T03:00:00-03:00');
+  const lag = (h) => statusMainLag(r, { statusText: `| \`main\` | \`${h}\` (Merge) |`, base: 'HEAD' });
+  assert.equal(lag(m0).problem, null, 'três commits, todos de bastidor');
+  put(r, { 'src/x.ts': 'codigo' });
+  commit(r, '2026-10-15T04:00:00-03:00');
+  assert.equal(lag(m0).problem, null, 'um de código é a tolerância de sempre');
+  put(r, { '.buddy-dev/bus/ledger/2026/10/15/y-claim.json': '{}', 'docs/20-conhecimento/f.md': 'ficha' });
+  commit(r, '2026-10-15T05:00:00-03:00');
+  assert.match(lag(m0).problem, /2 commit\(s\) de primeiro pai atrás/, 'ledger junto com documento conta');
+});
+
 test('sub-fase concluída no plano: precisa estar no CHANGELOG da raiz, e a última, no Estado dos dois READMEs', () => {
   const plano = '- [x] **M0.1 CLI**\n- [x] **M0.2 Log**:\n  - [x] **M0.2a Banco**\n  - **M0.2b IPC**\n- [ ] **M0.3 Efeitos**\n';
   const ok = repo({

@@ -49,7 +49,7 @@ const HELP = `bd — buddy-dev
   deps [--latest]                    protocolo de dependências (registro, versão exata, licença, prazo)
   ci-plan --event <evento> [--base <ref>]  o que a CI roda neste evento (código? qual matriz?)
   verifica [--registros|--hook]      autoverificação: commit de código sem registro, sem commit, sem push, 30 min sem registro
-  status-main                        reescreve a main e a contagem de PRs do STATUS pelo git
+  status-main                        reescreve a main e a contagem de PRs do STATUS pelo git (pega o claim do STATUS sozinho)
   orfaos                             links quebrados, documentação sem referência, exportação sem uso
   contexto [--compactou]             contexto essencial de governança (depois de compactar; --compactou registra a compactação)
   serve <pasta> [--port N] | --cmd "<comando>" --name <nome> | --list | --stop [--all|<id>|<pasta>]  servidor de conferência com dono e fim
@@ -212,7 +212,11 @@ const commands = {
   // STATUS na main atual pelo git (evolução de 2026-10-18). Exige claim do STATUS antes, como toda edição.
   'status-main'() {
     const warnings = [];
+    // O STATUS é documento vivo (AGENTS §2): o comando pega o claim sozinho (o barramento recusa se outra sessão o tem vivo)
+    // e o devolve se não houver o que mudar. Um passo só, sem desculpa para a linha da main ficar para trás.
+    claim(root(), '.buddy-dev/STATUS.md', { ttlMin: 10 });
     const changed = syncStatusMain(root(), { base: o.base ?? 'origin/main', warnings });
+    if (!changed) release(root(), '.buddy-dev/STATUS.md');
     console.log(changed ? 'STATUS atualizado com a main e a contagem de PRs do git' : 'STATUS já em dia com a main');
     warnings.forEach((w) => warn(w));
   },
@@ -423,7 +427,7 @@ const commands = {
     if (toPrune.length) fail(`branches que já deviam ter saído (rode bd prune): ${toPrune.map((b) => `${b.name} [${b.reason}]`).join(', ')}`);
     else ok('nenhuma branch para podar');
     const lag = statusMainLag(r, { base: 'origin/main' });
-    if (lag.problem) warn(`${lag.problem}: rode bd claim .buddy-dev/STATUS.md e bd status-main`);
+    if (lag.problem) warn(`${lag.problem}: rode bd status-main (ele pega o claim do STATUS sozinho)`);
     // Autoverificação antes de cada commit: o worktree usa os ganchos versionados (.githooks).
     if (ensureHooksPath(r)) ok('ganchos do repositório ligados (core.hooksPath = .githooks)');
     else ok('ganchos do repositório ligados');
