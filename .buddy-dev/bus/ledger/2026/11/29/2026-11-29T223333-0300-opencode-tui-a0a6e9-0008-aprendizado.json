@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "id": "2026-11-29T223333-0300-opencode-tui-a0a6e9-0008",
+  "ts": "2026-11-29T22:33:33-03:00",
+  "utc": "2026-11-30T01:33:33.795Z",
+  "session": "opencode-tui-a0a6e9",
+  "seq": 8,
+  "harness": "opencode-tui",
+  "model": "deepseek-v4.1-flash",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "detached",
+  "type": "aprendizado",
+  "summary": "Spawn do agy (Antigravity CLI 1.5.12) no Herdr: agy --model gemini-4-neon-high -i <prompt> em painel ao lado (pane.split), com sh -c 'cd <worktree> && exec agy ...'. O Herdr detecta como app antigravity. O agy abre em modo auto (edições aprovadas sozinhas); só o prompt segurou, git limpo nas duas pastas. hc read só traz a tela: para resposta longa usar --lines 300. Painel fechado com pane.close",
+  "refs": [],
+  "data": {}
+}

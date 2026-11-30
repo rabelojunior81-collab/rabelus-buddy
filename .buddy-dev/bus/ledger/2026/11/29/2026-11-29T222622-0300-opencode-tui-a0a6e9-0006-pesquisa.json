@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "id": "2026-11-29T222622-0300-opencode-tui-a0a6e9-0006",
+  "ts": "2026-11-29T22:26:22-03:00",
+  "utc": "2026-11-30T01:26:22.228Z",
+  "session": "opencode-tui-a0a6e9",
+  "seq": 6,
+  "harness": "opencode-tui",
+  "model": "deepseek-v4.1-flash",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "detached",
+  "type": "pesquisa",
+  "summary": "Teste do spawn de harness pelo Herdr (app novo, CLI hc): hc run --bg --name explorador opencode --prompt <tarefa de leitura> criou o terminal t4 (filho do t3) no meu worktree; hc wait --output + hc read devolveram a resposta; o filho concluiu em ~16 s sem alterar o worktree. Achado: hc wait --output casa também com o texto do próprio prompt na tela, então o marcador deve ser montado pelo filho, não escrito literal no prompt",
+  "refs": [],
+  "data": {}
+}

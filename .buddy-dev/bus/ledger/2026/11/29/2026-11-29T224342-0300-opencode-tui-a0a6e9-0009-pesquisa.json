@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "id": "2026-11-29T224342-0300-opencode-tui-a0a6e9-0009",
+  "ts": "2026-11-29T22:43:42-03:00",
+  "utc": "2026-11-30T01:43:42.205Z",
+  "session": "opencode-tui-a0a6e9",
+  "seq": 9,
+  "harness": "opencode-tui",
+  "model": "deepseek-v4.1-flash",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "docs/ficha-herdr-e-harnesses",
+  "type": "pesquisa",
+  "summary": "Ensaio com Claude Opus 5.5 médio (plan) e Copilot CLI 1.0.112 (plan, GPT-5.6 Luna) em painel do Herdr. Claude: 27 s, pwd correto, nada alterado. Copilot: blocked por question e por permission (hc keys respondeu), deny-tool write contornado por cat > no shell (só na pasta de estado do Copilot), e meu erro: dois hc keys seguidos entraram em Autopilot em vez de Interactive; git limpo. Consolidado em ficha docs/20-conhecimento/herdr-e-harnesses-em-paineis.md e registro do ensaio, em PR sem tocar documento com claim",
+  "refs": [],
+  "data": {}
+}
