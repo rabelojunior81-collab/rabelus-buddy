@@ -1,0 +1,18 @@
+{
+  "v": 1,
+  "id": "2026-11-29T215746-0300-codex-desktop-d8f7b2-0033",
+  "ts": "2026-11-29T21:57:46-03:00",
+  "utc": "2026-11-30T00:57:46.418Z",
+  "session": "codex-desktop-d8f7b2",
+  "seq": 33,
+  "harness": "codex-desktop",
+  "model": "desconhecido",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "main",
+  "type": "merge",
+  "summary": "PR #98: fix(docker): acesso à console, retorno do ChatGPT e visibilidade dos agentes do Mac",
+  "refs": [
+    "#98"
+  ],
+  "data": {}
+}

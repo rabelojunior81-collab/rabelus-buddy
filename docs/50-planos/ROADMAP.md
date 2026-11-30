@@ -1,13 +1,13 @@
 # Roadmap vivo
 
-**Classe:** PLANO · **Versão:** 2 (sobre a Revisão 0.2) · **Atualizado em:** 2026-10-17T20:28:11-03:00 · **Por:** buddy-dev (claude-code-vs-code-569aca)
+**Classe:** PLANO · **Versão:** 2 (sobre a Revisão 0.2) · **Atualizado em:** 2026-11-29T23:11:25-03:00 · **Por:** buddy-dev (opencode-tui-a0a6e9)
 **Estado:** aprovado pelo Pai em 2026-10-15. **Base:** [Revisão 0.2](../10-pesquisa/rev-0.2/RELATORIO.md) e ADRs [0008](../60-decisoes/0008-orcamento-por-assinaturas.md)–[0012](../60-decisoes/0012-canais-globais-rede-e-buzz.md). A ordem dos marcos foi aceita pelo Pai ([ADR 0010](../60-decisoes/0010-nucleo-governado-e-composicao.md)); o conteúdo detalhado de cada marco é proposta e vira SPEC quando o marco começar.
 
 Onde estamos e para onde vamos. Sem datas: o esforço real começa a ser medido no M0 (pelo ledger) e o roadmap é recalibrado ao fim de cada marco.
 
 ## Agora
 
-**M0 — Núcleo governado: concluído em 2026-10-17** ([retrospectiva](../registros/2026-10-17T193756-0300-retrospectiva-do-m0-e-proposta-de-roadmap/README.md)). **Agora: M1 — Orquestrador e multimodal**, na ordem C aprovada pelo Pai ([ADR 0018](../60-decisoes/0018-ordem-c-depois-do-m0.md)); SPEC 0002 em rascunho, aguardando a aprovação dele. A Fase 0 foi fechada em 2026-10-15 ([plano](./fase-0/PLANO.md)).
+**M0 — Núcleo governado: concluído em 2026-10-17** ([retrospectiva](../registros/2026-10-17T193756-0300-retrospectiva-do-m0-e-proposta-de-roadmap/README.md)). **M1 — Orquestrador e multimodal**, na ordem C aprovada pelo Pai ([ADR 0018](../60-decisoes/0018-ordem-c-depois-do-m0.md)): SPEC 0002 aprovada em 2026-10-18, M1.0 a M1.5 feitas e a console nova validada pelo Pai em 2026-10-21; faltam o ensaio de ponta a ponta (M1.6, adiado pelo Pai) e a sessão de TUI (M1.7). **Agora: M2 — Execução isolada**, em execução desde 2026-10-25 ([plano](./m2/PLANO.md)); o estado vivo está em [`STATUS.md`](../../.buddy-dev/STATUS.md). A Fase 0 foi fechada em 2026-10-15 ([plano](./fase-0/PLANO.md)).
 
 ## Princípio
 
