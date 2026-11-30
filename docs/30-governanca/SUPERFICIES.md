@@ -11,7 +11,7 @@ Um fato muda num lugar e precisa chegar a todos os lugares que o afirmam. Este m
 | Índices completos | ficha fora de `docs/20-conhecimento/README.md`; ADR fora de `docs/60-decisoes/README.md` ou com estado diferente do arquivo; SPEC fora de `docs/40-specs/README.md`; revisão fora de `docs/10-pesquisa/README.md` |
 | ADR aceita citada como "proposta" | qualquer documento vivo que ainda trate uma ADR aceita como proposta |
 | Carimbo "Atualizado em" | carimbo no futuro, ou mais de 6 h atrás do último commit do arquivo (editou e não recarimbou) |
-| `main` no STATUS | hash inexistente, ou mais de 1 commit de primeiro pai atrás da base |
+| `main` no STATUS | hash inexistente, ou mais de 1 commit de primeiro pai atrás da base; merge que só traz bastidor (ledger, diário, CHANGELOG e LEARNING-CURVE do `.buddy-dev`) não conta (2026-11-29) |
 | Sub-fase concluída chega ao produto | sub-fase `[x]` de um `docs/50-planos/*/PLANO.md` ausente do `CHANGELOG.md` da raiz; a última concluída ausente do Estado do `README.md` ou do `README.en.md` |
 
 Documentos de história não entram: registros, diário, changelogs, LEARNING-CURVE, ledger, arquivo, proveniência, pesquisa e o corpo das ADRs.

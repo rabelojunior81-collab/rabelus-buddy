@@ -1,0 +1,23 @@
+{
+  "v": 1,
+  "id": "2026-11-29T225524-0300-opencode-tui-a0a6e9-0014",
+  "ts": "2026-11-29T22:55:24-03:00",
+  "utc": "2026-11-30T01:55:24.366Z",
+  "session": "opencode-tui-a0a6e9",
+  "seq": 14,
+  "harness": "opencode-tui",
+  "model": "deepseek-v4.1-flash",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "detached",
+  "type": "prune",
+  "summary": "1 removida(s), 0 arquivada(s)",
+  "refs": [],
+  "data": {
+    "removed": [
+      "docs/ficha-herdr-e-harnesses"
+    ],
+    "archived": [],
+    "kept": [],
+    "skipped": []
+  }
+}
