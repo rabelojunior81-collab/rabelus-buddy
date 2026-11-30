@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "id": "2026-11-29T221806-0300-opencode-tui-a0a6e9-0002",
+  "ts": "2026-11-29T22:18:06-03:00",
+  "utc": "2026-11-30T01:18:06.826Z",
+  "session": "opencode-tui-a0a6e9",
+  "seq": 2,
+  "harness": "opencode-tui",
+  "model": "deepseek-v4.1-flash",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "chore/instancia-opencode-tui",
+  "type": "decisao",
+  "summary": "Nova instância do buddy-dev registrada no barramento: OpenCode TUI rodando num painel do Herdr (terminal multiplexer de agentes) no Mac mini, modelo deepseek-v4.1-flash via OpenCode Go. A sessão do Codex (codex-desktop-d8f7b2) continua aberta e não foi encerrada, por ordem do Pai; como o barramento aceita uma sessão por worktree, esta instância nasceu no worktree ../rabelus-buddy--opencode-tui, branch chore/instancia-opencode-tui, e não edita documento vivo com claim do Codex",
+  "refs": [],
+  "data": {}
+}
