@@ -1,6 +1,6 @@
 # Plano Macro — TODO de tudo
 
-**Classe:** PLANO · **Versão:** 2 (sobre a Revisão 0.2) · **Atualizado em:** 2026-10-25T17:23:18-03:00 · **Estado:** aprovado pelo Pai em 2026-10-15
+**Classe:** PLANO · **Versão:** 2 (sobre a Revisão 0.2) · **Atualizado em:** 2026-11-29T23:11:25-03:00 · **Estado:** aprovado pelo Pai em 2026-10-15
 
 Granularidade grossa: uma linha por capacidade do escopo completo, agrupada pelo marco que a entrega ([ROADMAP](./ROADMAP.md)). Cada linha ganha SPEC e plano quando o marco começa. Entre colchetes, a origem do requisito: briefing (§8), Revisão 0.2 (R1–R6) ou ADR.
 
@@ -29,7 +29,7 @@ Estado: `[ ]` aberto · `[~]` em andamento · `[x]` feito · `[?]` depende de de
 - [x] CLI `rabelus-buddy` / `rbuddy`, strings via catálogo pt-BR/en [ADR 0011; ADR 0002] — do próprio agente (M0.7)
 - [x] Console web local, superfície do Pai [ADR 0017] — M0.8 e M0.8d, ensaiadas no ambiente dele
 - [x] Auditoria append-only sem conteúdo sensível [§8] — auditoria de segredos (M0.7c)
-- [x] **M0 concluído em 2026-10-17** ([retrospectiva](../registros/2026-10-17T193756-0300-retrospectiva-do-m0-e-proposta-de-roadmap/README.md)); a nova ordem dos marcos aguarda o Pai
+- [x] **M0 concluído em 2026-10-17** ([retrospectiva](../registros/2026-10-17T193756-0300-retrospectiva-do-m0-e-proposta-de-roadmap/README.md)); ordem C aprovada pelo Pai ([ADR 0018](../60-decisoes/0018-ordem-c-depois-do-m0.md))
 
 ## M1 — Orquestrador e multimodal (ADR 0018)
 
@@ -49,10 +49,10 @@ Estado: `[ ]` aberto · `[~]` em andamento · `[x]` feito · `[?]` depende de de
 
 - [x] Spike `@anthropic-ai/sandbox-runtime` × `@microsoft/mxc-sdk` nos três SOs [R2] — SPEC 0003 aprovada em 2026-10-25; medido no Windows do Pai (MXC) e na CI (as duas); [ADR 0019](../60-decisoes/0019-contencao-pelo-mxc.md) aceita pelo Pai em 2026-10-25: MXC
 - [~] S1 em macOS (Seatbelt), Linux (bubblewrap + seccomp), Windows (resultado do spike) [R2; §8] — M2.1 (2026-10-25): os comandos do Buddy rodam contidos pela MXC nos três sistemas; falta o agente de fora (M2.2)
-- [x] Rede negada por padrão; proxy com lista de domínios por sessão; web como rede [R2; ADR 0012] — M2.3 (2026-10-25): proxy do núcleo e cartão "rede" com os quatro escopos
+- [x] Rede negada por padrão; proxy com lista de domínios por sessão; web como rede [R2; ADR 0012] — M2.3 (2026-10-25): proxy do núcleo e cartão "rede" com os quatro escopos; no macOS, desde 2026-11-02, o comando contido roda sem rede (brecha do loopback da MXC 1.0.1)
 - [ ] Worktree por sessão; integração com diff, aprovação e rollback [R5-4; ADR 0009]
 - [ ] Claims com geração (compare-and-set) sobre arquivos e worktrees; humano vence [R5-3; R5-8]
-- [>] S2 (VM descartável) para plugins de terceiros — 2026-10-25: o Cua (computador por agente) é candidato a adiantar o S2 para os agentes de fora; spike proposto como M2.8, aguardando o Pai
+- [>] S2 (VM descartável) para plugins de terceiros — 2026-10-25: o Cua (computador por agente) é candidato a adiantar o S2 para os agentes de fora; spike M2.8 aprovado e feito no mesmo dia: o Cua protege processos e arquivos, mas não controla a rede no Windows; a decisão de como seguir aguarda o Pai (`cua-depois-do-spike`)
 
 ## M3 — Interface de produto (ADR 0018)
 
