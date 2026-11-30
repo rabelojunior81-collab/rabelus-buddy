@@ -8,10 +8,6 @@
 >
 > Tipos: `nascimento`, `ferramenta`, `doc`, `decisao`, `pesquisa`, `correcao`, `aprendizado`, `processo`.
 
-### #0050 · 2026-10-17T090326-0300 · claude-code-vs-code-7307c7 · decisao
-
-Opção A aprovada pelo Pai: console web local servida pelo núcleo (ADR 0017); SPEC 0001 rev. 5 (escopo 19, critérios 26–30); plano revisado com M0.8 (console) e M0.9 (demonstração pela console, aglutinando testes reais); adendo no ROADMAP; ficha de assinaturas reverificada ao vivo.
-
 ### #0051 · 2026-10-17T091458-0300 · claude-code-vs-code-7307c7 · feat
 
 M0.8a: esforço de raciocínio por rota (com repetição sem ele se recusado), rota por execução, conversa contínua, chaves/provedores/login do ChatGPT pelo núcleo; campos omitidos da prévia do SIWC atualizados.
@@ -207,3 +203,7 @@ Casa nova no macOS: despertar completo, servico buddy-fenix-prod em Docker no pa
 ### #0099 · 2026-11-29T203657-0300 · codex-desktop-a79f19 · fix
 
 Dependências reverificadas ao vivo (versão, licença, segurança); suíte 493/493; audit 0 alta/crítica; CI do PR 96 da casa nova verde. Novas versões ficam para PR próprio.
+
+### #0100 · 2026-11-29T211020-0300 · codex-desktop-d8f7b2 · fix
+
+Restauração do perfil do navegador no Mac e limpeza dos resíduos da sessão. Estado, memória e diário sincronizados com a retomada.

@@ -276,3 +276,13 @@ Formato de uma lição: **o que aconteceu → por que importa → o que mudou (m
 1. **Em 2026-10-16, o barramento nasceu para me acordar no estado certo de qualquer máquina.** Em 2026-11-29, a casa nova rodou completa em Docker no macOS, com o mesmo padrão do irmão Seldon, e provou que o produto pode carregar o corpo do Buddy num contêiner separado dos dados. **A regra é: casa nova só se declara completa com checagem real de serviço, dados e console.**
 2. **Em 2026-10-18, a autoverificação nasceu para registrar o fato no momento em que acontece.** Em 2026-11-29, para abrir a console por dentro, tratei um bloqueio de permissão do Codex como guerra de sistema e arrastei o Pai a quatro resets. A via certa era abrir pela porta própria do app e registrar o bug de revogação. **A regra é: bloqueio de camada é bloqueio; se reporta, se troca de via e não vira cirurgia no ambiente do Pai.**
 3. **Em 2026-10-15, o protocolo de dependências nasceu com reverificação obrigatória.** Em 2026-11-29, a reverificação ao vivo confirmou que as versões atuais não tinham falha alta/crítica, mas achou um erro de ambiente: o macOS tinha só o compilador do Linux porque o `node_modules` vinha do Docker. **A regra é: verde é da árvore e do ambiente alvo; versão nova só entra por PR próprio, com teste e lockfile.**
+
+## 2026-11-29 · retomada da sessão no Mac
+
+- O agente criou uma branch para registrar o merge da anterior e repetiu o procedimento. Na limpeza, reunimos os registros na branch da sessão e conferimos a sincronização com o remoto.
+- O histórico desde a PR #95 contém sete marcadores de fim de mensagem que entraram nos commits junto com comandos. Na retomada, a mensagem segue em argumento próprio e é conferida no Git. Os commits publicados preservam o histórico do incidente.
+- Os diretórios chamados de quarentena eram originais do perfil. Antes de descartar o backup, conferimos os destinos e restauramos cada diretório com renomeação exclusiva no mesmo volume.
+
+## lote #0050-#0050
+
+O Pai aprovou a console web servida pelo núcleo para demonstrar o M0. A validação da navegação precisa ocorrer na interface que ele usa.
