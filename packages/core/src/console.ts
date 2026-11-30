@@ -92,6 +92,15 @@ export async function startConsole({ home, methods, touch, port = Number(process
     if (req.headers.host !== `127.0.0.1:${bound}`) return json(res, 403, { error: { message: 'host' } });
     const cookieName = `rbuddy_console_${bound}`;
 
+    const denyEntry = (reason: string) => {
+      if (process.env.RBUDDY_HOST_INVENTORY && req.method === 'GET' && (url.pathname === '/' || url.pathname === '/entrar') && req.headers.accept?.includes('text/html')) {
+        const lang = req.headers['accept-language']?.startsWith('en') ? 'en' : 'pt-BR';
+        const messages = catalog(lang)?.login as { openDockerConsole: string };
+        return send(res, 401, messages.openDockerConsole, 'text/plain; charset=utf-8');
+      }
+      return json(res, 401, { error: { message: reason } });
+    };
+
     // Entrada: o token (uma vez) ou o bilhete viram o cookie, e a resposta volta para a URL limpa.
     const enter = () => {
       res.writeHead(303, { location: '/', 'set-cookie': `${cookieName}=${cookieValue}; HttpOnly; SameSite=Strict; Path=/`, 'cache-control': 'no-store', 'referrer-policy': 'no-referrer' });
@@ -101,7 +110,7 @@ export async function startConsole({ home, methods, touch, port = Number(process
       const c = url.searchParams.get('c') ?? '';
       const exp = tickets.get(c);
       tickets.delete(c);
-      if (exp === undefined || now() > exp) return json(res, 401, { error: { message: 'bilhete' } });
+      if (exp === undefined || now() > exp) return denyEntry('bilhete');
       return enter();
     }
     if (req.method === 'GET' && url.pathname === '/' && url.searchParams.has('t')) {
@@ -114,7 +123,7 @@ export async function startConsole({ home, methods, touch, port = Number(process
       const i = kv.indexOf('=');
       return i > 0 && kv.slice(0, i).trim() === cookieName && same(kv.slice(i + 1).trim(), cookieValue);
     });
-    if (!byHeader && !byCookie) return json(res, 401, { error: { message: 'token' } });
+    if (!byHeader && !byCookie) return denyEntry('token');
     // O cookie vai junto em pedidos de outra porta do 127.0.0.1 (mesmo site): POST pelo cookie só da
     // própria origem e com JSON, que força o preflight num pedido de fora.
     const isJson = /^application\/json(;|$)/i.test(String(req.headers['content-type'] ?? '').trim());

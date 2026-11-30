@@ -1263,7 +1263,7 @@ async function refreshAgents() {
   if (r.hostInventory) {
     const info = r.hostInventory;
     const label = info.at ? new Date(info.at).toLocaleTimeString(lang) : '';
-    $('agents').append(el('div', { class: 'day' }, t('console.side.' + (info.state === 'online' ? 'macInventory' : 'macOffline'), { time: label })));
+    $('agents').append(el('div', { class: 'day' }, info.state === 'online' ? t('console.side.macInventory', { time: label }) : t('console.side.macOffline')));
     for (const id of info.ids || []) {
       const h = r.harnesses.find((item) => item.id === id);
       $('agents').append(el('div', { class: 'agent' }, h ? harnessIcon(h) : null, h?.name || id));
@@ -1594,7 +1594,7 @@ $('login').addEventListener('click', async () => {
   try {
     const { url } = await api('auth.chatgpt.start');
     if (w) { w.opener = null; w.location.href = url; }
-    $('loginMsg').replaceChildren(el('a', { href: url, target: '_blank', rel: 'noopener noreferrer' }, t('console.chatgpt.continueLogin')));
+    $('loginMsg').replaceChildren(w ? '' : t('console.chatgpt.popup') + ' ', el('a', { href: url, target: '_blank', rel: 'noopener noreferrer' }, t('console.chatgpt.continueLogin')));
   } catch (e) { if (w) w.close(); $('loginMsg').className = 'msg bad'; $('loginMsg').textContent = t('console.error', { message: e.message }); }
   void refreshAuth();
 });

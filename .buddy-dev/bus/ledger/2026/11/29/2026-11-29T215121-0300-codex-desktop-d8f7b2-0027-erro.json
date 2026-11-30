@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "id": "2026-11-29T215121-0300-codex-desktop-d8f7b2-0027",
+  "ts": "2026-11-29T21:51:21-03:00",
+  "utc": "2026-11-30T00:51:21.795Z",
+  "session": "codex-desktop-d8f7b2",
+  "seq": 27,
+  "harness": "codex-desktop",
+  "model": "desconhecido",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "chore/sessao-registros",
+  "type": "erro",
+  "summary": "A suíte completa detectou uma chave de tradução órfã e uma chave montada sem valores verificáveis. Corrigi a interface nos dois idiomas. O ensaio do serviço real confirmou bilhete 303 → 200 e recusa de reuso 401, cinco agentes do Mac no inventário e retorno OAuth de recusa reconhecido pelo núcleo.",
+  "refs": [],
+  "data": {}
+}

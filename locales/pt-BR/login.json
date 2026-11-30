@@ -1,5 +1,6 @@
 {
   "login": {
+    "openDockerConsole": "Abra abrir-rabelus-buddy.command pelo Finder para entrar com um novo bilhete no navegador padrão.",
     "usage": "Uso: rbuddy login chatgpt [--no-browser] | opencode-go | ollama-cloud | openrouter   ·   rbuddy logout <provedor>",
     "openUrl": "Para entrar com o ChatGPT, abra no navegador:\n{{url}}",
     "waiting": "Esperando o retorno do navegador (até 5 minutos)…",

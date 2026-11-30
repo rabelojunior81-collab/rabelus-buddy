@@ -10,6 +10,8 @@ O formato segue o [Keep a Changelog 1.1.0](https://keepachangelog.com/pt-BR/1.1.
 
 ### Adicionado
 
+- Console no Mac com Docker Desktop. O atalho do Finder emite um bilhete a cada abertura, a barra lateral lista os agentes detectados no Mac e o retorno do login do ChatGPT chega ao núcleo pelo loopback.
+
 - **Teste do Cua** (M2.8, 2026-10-25, aprovado pelo Pai). Um computador por agente pelo Docker do Pai: o OpenCode rodou lá dentro sem ver as pastas do Pai, e os arquivos foram e voltaram com a lista do que mudou. No Windows, o Cua não controla a internet do agente; a decisão de como seguir é do Pai.
 
 - **O Codex roda contido** (M2.2, 2026-10-25). Escolhido como agente, o Codex trabalha dentro da pasta de trabalho, preso pelo sistema: escreve ali sem pedir, não consegue escrever fora (nem tentando com permissão ampliada) e só acessa a internet do provedor dele; outros sites passam pelo cartão. O log diz se cada agente rodou contido e, se não, por quê.
