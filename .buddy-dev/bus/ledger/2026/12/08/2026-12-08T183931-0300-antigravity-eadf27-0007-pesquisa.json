@@ -1,0 +1,18 @@
+{
+  "v": 1,
+  "id": "2026-12-08T183931-0300-antigravity-eadf27-0007",
+  "ts": "2026-12-08T18:39:31-03:00",
+  "utc": "2026-12-08T21:39:31.048Z",
+  "session": "antigravity-eadf27",
+  "seq": 7,
+  "harness": "antigravity",
+  "model": "gemini-4-neon",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "chore/despertar-antigravity",
+  "type": "pesquisa",
+  "summary": "E2 concluída na console: seletor de modelos abre por clique e Cmd/Meta+k, fecha por Esc; catálogo ao vivo com ChatGPT (8), OpenCode Go (36) e OpenRouter (476, sem credencial); busca, 5 filtros e 6 níveis de esforço (até Máximo) funcionando para GPT-6.1-Sol. Captura: 02-seletor-de-modelos-e-filtros.png",
+  "refs": [
+    "docs/registros/2026-12-08T183450-0300-ensaio-de-navegacao-da-console-em-docker-pelo-antigravity/02-seletor-de-modelos-e-filtros.png"
+  ],
+  "data": {}
+}

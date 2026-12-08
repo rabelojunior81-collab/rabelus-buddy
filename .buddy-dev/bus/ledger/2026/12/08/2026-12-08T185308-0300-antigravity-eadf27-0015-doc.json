@@ -1,0 +1,22 @@
+{
+  "v": 1,
+  "id": "2026-12-08T185308-0300-antigravity-eadf27-0015",
+  "ts": "2026-12-08T18:53:08-03:00",
+  "utc": "2026-12-08T21:53:08.465Z",
+  "session": "antigravity-eadf27",
+  "seq": 15,
+  "harness": "antigravity",
+  "model": "gemini-4-neon",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "chore/despertar-antigravity",
+  "type": "doc",
+  "summary": "Registro do ensaio E1-E6 (7 capturas), plano concluído, STATUS.md, BOOTSTRAP.md, diário 2026-12-08 e changelog atualizados.",
+  "refs": [
+    "docs/registros/2026-12-08T183450-0300-ensaio-de-navegacao-da-console-em-docker-pelo-antigravity/README.md",
+    "docs/50-planos/ensaio-console-antigravity/PLANO.md",
+    ".buddy-dev/STATUS.md",
+    "BOOTSTRAP.md",
+    ".buddy-dev/diario/2026-12-08.md"
+  ],
+  "data": {}
+}

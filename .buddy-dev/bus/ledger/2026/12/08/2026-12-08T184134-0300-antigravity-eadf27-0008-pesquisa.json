@@ -1,0 +1,18 @@
+{
+  "v": 1,
+  "id": "2026-12-08T184134-0300-antigravity-eadf27-0008",
+  "ts": "2026-12-08T18:41:34-03:00",
+  "utc": "2026-12-08T21:41:34.230Z",
+  "session": "antigravity-eadf27",
+  "seq": 8,
+  "harness": "antigravity",
+  "model": "gemini-4-neon",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "chore/despertar-antigravity",
+  "type": "pesquisa",
+  "summary": "E3 concluída na console: 5 modos de permissão com aviso em Sem perguntas; Ajustes com workspace /data/area-de-trabalho, 7 execuções no histórico, ChatGPT conectado e Ollama Cloud com chave guardada (cache do seletor de modelos ainda mostrava sem chave); 26 janelas expandidas; idioma en/pt-BR e tema claro validados. Captura: 03-ajustes-consumo-tema-claro.png",
+  "refs": [
+    "docs/registros/2026-12-08T183450-0300-ensaio-de-navegacao-da-console-em-docker-pelo-antigravity/03-ajustes-consumo-tema-claro.png"
+  ],
+  "data": {}
+}

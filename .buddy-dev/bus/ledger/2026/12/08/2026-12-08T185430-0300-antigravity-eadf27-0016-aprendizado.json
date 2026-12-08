@@ -1,0 +1,19 @@
+{
+  "v": 1,
+  "id": "2026-12-08T185430-0300-antigravity-eadf27-0016",
+  "ts": "2026-12-08T18:54:30-03:00",
+  "utc": "2026-12-08T21:54:30.279Z",
+  "session": "antigravity-eadf27",
+  "seq": 16,
+  "harness": "antigravity",
+  "model": "gemini-4-neon",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "chore/despertar-antigravity",
+  "type": "aprendizado",
+  "summary": "Lição do lote #0052-#0052 extraída para LEARNING-CURVE.md e prune do CHANGELOG executado mantendo 50/50 entradas.",
+  "refs": [
+    ".buddy-dev/LEARNING-CURVE.md",
+    ".buddy-dev/CHANGELOG.md"
+  ],
+  "data": {}
+}

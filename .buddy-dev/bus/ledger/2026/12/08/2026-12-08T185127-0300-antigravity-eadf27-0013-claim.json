@@ -1,0 +1,19 @@
+{
+  "v": 1,
+  "id": "2026-12-08T185127-0300-antigravity-eadf27-0013",
+  "ts": "2026-12-08T18:51:27-03:00",
+  "utc": "2026-12-08T21:51:27.642Z",
+  "session": "antigravity-eadf27",
+  "seq": 13,
+  "harness": "antigravity",
+  "model": "gemini-4-neon",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "chore/despertar-antigravity",
+  "type": "claim",
+  "summary": ".buddy-dev/STATUS.md",
+  "refs": [],
+  "data": {
+    "expiresUtc": "2026-12-08T22:01:27.642Z",
+    "tookOverFrom": null
+  }
+}

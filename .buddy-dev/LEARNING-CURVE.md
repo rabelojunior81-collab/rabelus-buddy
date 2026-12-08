@@ -290,3 +290,7 @@ O Pai aprovou a console web servida pelo núcleo para demonstrar o M0. A valida�
 ## lote #0051-#0051
 
 A rota e o esforço pertencem à execução. No ensaio da console, a conexão da conta e a disponibilidade de cada executor também foram conferidas separadamente.
+
+## lote #0052-#0052
+
+1. **A console web local nasceu na M0.8 (entrada #0052) para substituir o teste por terminal pela superfície real do Pai.** Hoje (2026-12-08), usando a mesma console já servida em Docker pelo navegador interno do Antigravity, o uso real como usuário voltou a encontrar detalhes que a suíte de 499 testes não pega sozinha: quebra do botão de envio quando `Parar` aparece junto de modelos longos, estouro vertical da pílula de esforço em 375 px e atraso de cache de credencial no seletor de modelos. → Navegar o produto em tela real em cada mudança de ambiente continua sendo parte do trabalho de engenharia, nunca redundância.

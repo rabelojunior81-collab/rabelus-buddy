@@ -8,10 +8,6 @@
 >
 > Tipos: `nascimento`, `ferramenta`, `doc`, `decisao`, `pesquisa`, `correcao`, `aprendizado`, `processo`.
 
-### #0052 · 2026-10-17T094540-0300 · claude-code-vs-code-7307c7 · feat
-
-M0.8: console web local (chat com esforço, provedor, aprovações, conversa contínua, chaves, login do ChatGPT, consumo, Retomar; pt-BR/en; celular), aberta por abrir-rabelus-buddy.cmd; ensaiada na máquina do Pai, que acompanhou e corrigiu o layout; nove defeitos achados e corrigidos com teste.
-
 ### #0053 · 2026-10-17T164139-0300 · claude-code-vs-code-7307c7 · fix
 
 ChatGPT sem resposta na console: o backend real manda output vazio no response.completed; o núcleo lê os itens de response.output_item.done (medido ao vivo, teste com a sequência real); console formata listas e blocos de código, 'Trocar de conta' quando conectado, rótulos acessíveis traduzidos; login do ChatGPT do Pai feito
@@ -207,3 +203,7 @@ Restauração do perfil do navegador no Mac e limpeza dos resíduos da sessão. 
 ### #0101 · 2026-11-29T215305-0300 · codex-desktop-d8f7b2 · fix
 
 Console em Docker no Mac: atalho autenticado, inventário dos agentes locais e retorno do login do ChatGPT.
+
+### #0102 · 2026-12-08T185308-0300 · antigravity-eadf27 · docs
+
+Despertar no Antigravity (macOS) e ensaio completo de uso real da console em Docker no navegador interno, com capturas e registros

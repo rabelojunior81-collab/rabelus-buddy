@@ -1,0 +1,18 @@
+{
+  "v": 1,
+  "id": "2026-12-08T183804-0300-antigravity-eadf27-0006",
+  "ts": "2026-12-08T18:38:04-03:00",
+  "utc": "2026-12-08T21:38:04.296Z",
+  "session": "antigravity-eadf27",
+  "seq": 6,
+  "harness": "antigravity",
+  "model": "gemini-4-neon",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "chore/despertar-antigravity",
+  "type": "pesquisa",
+  "summary": "E1 concluída na console: popover de harness lista apenas Buddy no contêiner; sugestões preenchem #task; históricos de 29/11 (ses-38427b92 e ses-34aae9ef) e toggle Mostrar raciocínio e ações expandem etapas, custo e raciocínio. Captura: 01-conversa-historica-e-detalhes.png",
+  "refs": [
+    "docs/registros/2026-12-08T183450-0300-ensaio-de-navegacao-da-console-em-docker-pelo-antigravity/01-conversa-historica-e-detalhes.png"
+  ],
+  "data": {}
+}

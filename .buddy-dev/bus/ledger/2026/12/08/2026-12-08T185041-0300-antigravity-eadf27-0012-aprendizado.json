@@ -1,0 +1,18 @@
+{
+  "v": 1,
+  "id": "2026-12-08T185041-0300-antigravity-eadf27-0012",
+  "ts": "2026-12-08T18:50:41-03:00",
+  "utc": "2026-12-08T21:50:41.168Z",
+  "session": "antigravity-eadf27",
+  "seq": 12,
+  "harness": "antigravity",
+  "model": "gemini-4-neon",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "chore/despertar-antigravity",
+  "type": "aprendizado",
+  "summary": "E6 mobile (375x812) concluída: sem rolagem horizontal, gaveta lateral (#menuBtn/.side.open/#scrim) e botões em 1 linha, mas #effortPill quebra 'Padrão do provedor' vazando da altura de 24px e #mBtn oculta nome do modelo/encosta ícone no #aBtn. Captura: 07-layout-mobile-375px.png",
+  "refs": [
+    "docs/registros/2026-12-08T183450-0300-ensaio-de-navegacao-da-console-em-docker-pelo-antigravity/07-layout-mobile-375px.png"
+  ],
+  "data": {}
+}

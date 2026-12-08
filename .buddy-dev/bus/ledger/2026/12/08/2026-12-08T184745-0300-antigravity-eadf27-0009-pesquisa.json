@@ -1,0 +1,18 @@
+{
+  "v": 1,
+  "id": "2026-12-08T184745-0300-antigravity-eadf27-0009",
+  "ts": "2026-12-08T18:47:45-03:00",
+  "utc": "2026-12-08T21:47:45.037Z",
+  "session": "antigravity-eadf27",
+  "seq": 9,
+  "harness": "antigravity",
+  "model": "gemini-4-neon",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "chore/despertar-antigravity",
+  "type": "pesquisa",
+  "summary": "E4 concluída na console: envio real via chatgpt/gpt-6.1-sol (confirmando OAuth do ChatGPT no Docker ao vivo); leu texto (OLIVA-42) e imagem (Verde-oliva), remoção/reanexo de chips e Markdown completo (tabela, blockquote, code, 2 × 3 = 6). Captura: 04-conversa-anexos-e-markdown.png",
+  "refs": [
+    "docs/registros/2026-12-08T183450-0300-ensaio-de-navegacao-da-console-em-docker-pelo-antigravity/04-conversa-anexos-e-markdown.png"
+  ],
+  "data": {}
+}

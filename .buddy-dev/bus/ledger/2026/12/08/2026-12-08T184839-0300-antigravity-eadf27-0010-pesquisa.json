@@ -1,0 +1,18 @@
+{
+  "v": 1,
+  "id": "2026-12-08T184839-0300-antigravity-eadf27-0010",
+  "ts": "2026-12-08T18:48:39-03:00",
+  "utc": "2026-12-08T21:48:39.504Z",
+  "session": "antigravity-eadf27",
+  "seq": 10,
+  "harness": "antigravity",
+  "model": "gemini-4-neon",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "chore/despertar-antigravity",
+  "type": "pesquisa",
+  "summary": "E5a concluída na console: cartão de aprovação humana capturado ao vivo em modo Manual ('O Buddy quer escrever: ensaio-antigravity.txt') com 5 ações de escopo e status ao vivo 'Aguardando sua aprovação'. Captura: 05-cartao-aprovacao-humana.png",
+  "refs": [
+    "docs/registros/2026-12-08T183450-0300-ensaio-de-navegacao-da-console-em-docker-pelo-antigravity/05-cartao-aprovacao-humana.png"
+  ],
+  "data": {}
+}
