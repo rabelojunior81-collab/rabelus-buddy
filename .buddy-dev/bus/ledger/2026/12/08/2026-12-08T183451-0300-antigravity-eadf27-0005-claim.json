@@ -1,0 +1,19 @@
+{
+  "v": 1,
+  "id": "2026-12-08T183451-0300-antigravity-eadf27-0005",
+  "ts": "2026-12-08T18:34:51-03:00",
+  "utc": "2026-12-08T21:34:51.201Z",
+  "session": "antigravity-eadf27",
+  "seq": 5,
+  "harness": "antigravity",
+  "model": "gemini-4-neon",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "chore/despertar-antigravity",
+  "type": "claim",
+  "summary": "docs/50-planos/ensaio-console-antigravity/PLANO.md",
+  "refs": [],
+  "data": {
+    "expiresUtc": "2026-12-08T22:04:51.201Z",
+    "tookOverFrom": null
+  }
+}

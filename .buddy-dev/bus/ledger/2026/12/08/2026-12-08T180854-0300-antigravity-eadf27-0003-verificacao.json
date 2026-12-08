@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "id": "2026-12-08T180854-0300-antigravity-eadf27-0003",
+  "ts": "2026-12-08T18:08:54-03:00",
+  "utc": "2026-12-08T21:08:54.169Z",
+  "session": "antigravity-eadf27",
+  "seq": 3,
+  "harness": "antigravity",
+  "model": "gemini-4-neon",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "chore/despertar-antigravity",
+  "type": "verificacao",
+  "summary": "Console em Docker (http://127.0.0.1:47321/) autenticada via bilhete novo de uso único e aberta no browser in-app do Antigravity; URL limpa, núcleo conectado, 5 harnesses detectados no Mac às 18:08:09 e Ajustes conferidos (OpenCode Go com chave e ChatGPT conectado).",
+  "refs": [],
+  "data": {}
+}

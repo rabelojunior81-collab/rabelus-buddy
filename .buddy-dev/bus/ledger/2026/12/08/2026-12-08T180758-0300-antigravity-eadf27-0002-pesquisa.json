@@ -1,0 +1,20 @@
+{
+  "v": 1,
+  "id": "2026-12-08T180758-0300-antigravity-eadf27-0002",
+  "ts": "2026-12-08T18:07:58-03:00",
+  "utc": "2026-12-08T21:07:58.055Z",
+  "session": "antigravity-eadf27",
+  "seq": 2,
+  "harness": "antigravity",
+  "model": "gemini-4-neon",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "chore/despertar-antigravity",
+  "type": "pesquisa",
+  "summary": "Despertar no Antigravity (macOS 27.2.1): explorados containers buddy-fenix-prod e seldon-lars-prod, 5 harnesses no Mac, pastas irmãs do Lab, falha da CI agendada (npm audit em ws) e 36 posts do Blog (29/11 a 08/12, incluindo chegada da Demerzel e Buzz)",
+  "refs": [
+    ".buddy-dev/STATUS.md",
+    "workspace/blog/posts-manifest.json",
+    "workspace/mac-harnesses.json"
+  ],
+  "data": {}
+}

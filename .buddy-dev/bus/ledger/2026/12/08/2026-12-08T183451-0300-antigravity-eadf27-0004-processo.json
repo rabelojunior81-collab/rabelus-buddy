@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "id": "2026-12-08T183451-0300-antigravity-eadf27-0004",
+  "ts": "2026-12-08T18:34:51-03:00",
+  "utc": "2026-12-08T21:34:51.045Z",
+  "session": "antigravity-eadf27",
+  "seq": 4,
+  "harness": "antigravity",
+  "model": "gemini-4-neon",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "chore/despertar-antigravity",
+  "type": "processo",
+  "summary": "Missão aberta a pedido do Pai: navegar toda a console do Rabelus Buddy em Docker como usuário real pelo browser in-app do Antigravity, com capturas e registro completo",
+  "refs": [],
+  "data": {}
+}

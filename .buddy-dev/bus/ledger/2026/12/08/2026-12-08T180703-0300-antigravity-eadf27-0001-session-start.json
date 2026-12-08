@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "id": "2026-12-08T180703-0300-antigravity-eadf27-0001",
+  "ts": "2026-12-08T18:07:03-03:00",
+  "utc": "2026-12-08T21:07:03.545Z",
+  "session": "antigravity-eadf27",
+  "seq": 1,
+  "harness": "antigravity",
+  "model": "gemini-4-neon",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "chore/despertar-antigravity",
+  "type": "session-start",
+  "summary": "Despertar completo no Antigravity (macOS), explorar ambiente Docker/Lab e Blog dos irmãos, e abrir console autenticada no browser in-app",
+  "refs": [],
+  "data": {}
+}
