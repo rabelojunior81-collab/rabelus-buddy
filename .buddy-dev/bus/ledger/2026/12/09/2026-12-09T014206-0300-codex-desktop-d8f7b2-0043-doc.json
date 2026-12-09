@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "id": "2026-12-09T014206-0300-codex-desktop-d8f7b2-0043",
+  "ts": "2026-12-09T01:42:06-03:00",
+  "utc": "2026-12-09T04:42:06.630Z",
+  "session": "codex-desktop-d8f7b2",
+  "seq": 43,
+  "harness": "codex-desktop",
+  "model": "desconhecido",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "docs/fechamento-codex-mac",
+  "type": "doc",
+  "summary": "Início da edição editorial compartilhada: post de fechamento e daily de 09/12, com correção contextual nos relatos de 29/11.",
+  "refs": [],
+  "data": {}
+}

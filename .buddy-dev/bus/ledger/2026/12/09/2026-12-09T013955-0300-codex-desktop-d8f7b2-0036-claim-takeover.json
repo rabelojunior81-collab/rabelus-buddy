@@ -1,0 +1,19 @@
+{
+  "v": 1,
+  "id": "2026-12-09T013955-0300-codex-desktop-d8f7b2-0036",
+  "ts": "2026-12-09T01:39:55-03:00",
+  "utc": "2026-12-09T04:39:55.093Z",
+  "session": "codex-desktop-d8f7b2",
+  "seq": 36,
+  "harness": "codex-desktop",
+  "model": "desconhecido",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "docs/fechamento-codex-mac",
+  "type": "claim-takeover",
+  "summary": ".buddy-dev/STATUS.md",
+  "refs": [],
+  "data": {
+    "expiresUtc": "2026-12-09T04:49:55.093Z",
+    "tookOverFrom": "antigravity-eadf27"
+  }
+}
