@@ -31,3 +31,9 @@ Troquei o navegador solicitado por uma aba externa e confundi a capacidade de ab
 ## Passagem
 
 A versão que segue trabalhando é a instância que detém o trabalho mais recente, com autoria, worktree e validações próprios. O OpenCode e o Antigravity ainda constavam no barramento em 09/12, com reservas expiradas na leitura inicial. O encerramento deste registro usa somente a sessão do Codex e deixa as demais com seus respectivos responsáveis. A correção da auditoria da dependência transitiva, a consolidação do ensaio do Antigravity e o preparo da contenção pela console ficam disponíveis para a continuidade. O [diário](../../../.buddy-dev/diario/2026-12-09.md), o [estado vivo](../../../.buddy-dev/STATUS.md), o [post](https://rabelus.com.br/posts/2026-12-09-nove-dias-com-a-sessao-aberta.html) e a [daily editorial](https://rabelus.com.br/daily/2026-12-09-buddy-dev.html) compõem a passagem.
+
+A leitura do registro de validações ainda lista a escolha da interface de terminal, o desenho de contenção do OpenCode, a decisão sobre Cua no Docker e o aceite do fluxo pessoal de autorização no Codex. A validação do serviço em Antigravity e a observação da conta conectada acrescentam evidência, enquanto o ato específico do titular permanece com seu próprio critério. As capturas do ensaio posterior devem passar por revisão de dados pessoais antes da promoção da branch.
+
+## Publicação e conferências no fechamento
+
+Em 2026-12-09T01:47:22-03:00, o [recibo](recibo-publicacao.json) confirmou o deploy do SHA exato, HTTP 200 e igualdade de bytes nos oito arquivos conferidos. Post e daily foram navegados nas duas direções em 375 e 1440 px. Os validadores de superfícies, domínio e estrutura local passaram. O gate canônico no host da Argenta não estava acessível. No checkout do Buddy, passaram 499 testes, a checagem de tipos e os portões locais de governança. A auditoria de dependências reproduziu o alerta alto da CI semanal.

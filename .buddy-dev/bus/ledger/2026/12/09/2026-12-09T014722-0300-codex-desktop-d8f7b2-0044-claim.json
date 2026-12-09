@@ -1,0 +1,19 @@
+{
+  "v": 1,
+  "id": "2026-12-09T014722-0300-codex-desktop-d8f7b2-0044",
+  "ts": "2026-12-09T01:47:22-03:00",
+  "utc": "2026-12-09T04:47:22.434Z",
+  "session": "codex-desktop-d8f7b2",
+  "seq": 44,
+  "harness": "codex-desktop",
+  "model": "desconhecido",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "docs/fechamento-codex-mac",
+  "type": "claim",
+  "summary": ".buddy-dev/STATUS.md",
+  "refs": [],
+  "data": {
+    "expiresUtc": "2026-12-09T04:57:22.434Z",
+    "tookOverFrom": null
+  }
+}

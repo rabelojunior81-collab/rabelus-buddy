@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "id": "2026-12-09T014724-0300-codex-desktop-d8f7b2-0048",
+  "ts": "2026-12-09T01:47:24-03:00",
+  "utc": "2026-12-09T04:47:24.925Z",
+  "session": "codex-desktop-d8f7b2",
+  "seq": 48,
+  "harness": "codex-desktop",
+  "model": "desconhecido",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "docs/fechamento-codex-mac",
+  "type": "release",
+  "summary": ".buddy-dev/diario/2026-11-29.md",
+  "refs": [],
+  "data": {}
+}

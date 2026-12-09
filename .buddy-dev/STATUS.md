@@ -18,7 +18,7 @@ Histórico da fase até o M0 (missões de 2026-10-15 ao M0.9): no arquivo morto,
 
 **Segunda instância (29/11/2026, sessão `opencode-tui-a0a6e9`, OpenCode TUI no Herdr).** O Pai acordou o buddy-dev numa segunda instância enquanto a do Codex ficava sem limite. Como o barramento aceita uma sessão por worktree, ela mora em `../rabelus-buddy--opencode-tui`. Nela: ensaio de abrir, esperar e fechar agentes em painéis do Herdr com OpenCode, agy, Claude Code e Copilot CLI ([ficha](../docs/20-conhecimento/herdr-e-harnesses-em-paineis.md), [registro](../docs/registros/2026-11-29T224250-0300-ensaio-de-agentes-em-paineis-do-herdr-com-quatro-harnesses/README.md)); PRs #99 a #102, entre elas três correções do `bd` (merge em worktree secundário, claim assumido de sessão vencida e tolerância da `main` do STATUS, que agora ignora merges só de bastidor; `bd status-main` pega o claim sozinho). Suíte 499/499.
 
-**Console no Mac com Docker.** O atalho do Finder abre o navegador padrão por bilhete. A barra lateral mostra cinco agentes instalados no Mac; a execução pelo núcleo continua limitada aos agentes disponíveis no contêiner. O retorno do ChatGPT chegou ao núcleo em um ensaio de recusa. Falta a autorização da conta real pelo Pai. [Ensaio dos três fluxos](../docs/registros/2026-11-29T215232-0300-ensaio-da-console-em-docker-no-mac/README.md).
+**Console no Mac com Docker.** O atalho do Finder abre o navegador padrão por bilhete. A barra lateral mostra cinco agentes instalados no Mac; a execução pelo núcleo continua limitada aos agentes disponíveis no contêiner. O retorno do ChatGPT chegou ao núcleo em um ensaio de recusa em 29/11. Em 08/12 o Antigravity registrou a conta conectada e em uso. Resta a evidência da autorização pessoal no navegador interno do Codex, conforme o registro de validações. [Ensaio dos três fluxos](../docs/registros/2026-11-29T215232-0300-ensaio-da-console-em-docker-no-mac/README.md).
 
 **Continuidade em 09/12.** O ensaio de 08/12 no Antigravity está publicado na branch de trabalho dessa instância, ainda fora da `main`. O registro descreve conversa real via ChatGPT com anexos, aprovação e uso de ferramentas. O momento e o navegador da autorização pessoal continuam sem confirmação, e o registro de validações preserva esse critério. A rotina de dependências passou em 08/12. A última CI semanal reprovou por um alerta alto na dependência transitiva `ws` ([execução](https://github.com/rabelojunior81-collab/rabelus-buddy/actions/runs/47973001658)).
 
@@ -31,7 +31,7 @@ Histórico da fase até o M0 (missões de 2026-10-15 ao M0.9): no arquivo morto,
 | `main` | `726871e` (Merge #103: docs: STATUS e superfícies coerentes, com o aviso ao Codex), CI verde |
 | PRs mergeados | #1–#103, por merge commit, pelo buddy-dev (ADR 0003) |
 | Conta GitHub | **Free** medido em 2026-10-15 (rulesets e proteção de branch em repositório privado respondiam "Upgrade to GitHub Pro"); em 2026-10-18 o Pai atualizou o plano de minutos e em 2026-10-20 o repositório virou público, quando a proteção da `main` por ruleset passou a existir; o plano atual não foi medido de novo. Desde 2026-10-16: "Automatically delete head branches" ligado e só merge commit permitido (squash e rebase desligados) |
-| Blog | `rabelus-lab-blog` em `7302964`; clone de trabalho em `workspace/blog` (exigido pelo gate do `bd`) |
+| Blog | `rabelus-lab-blog` em `8ca7fa8` no fecho de 09/12; clone de trabalho em `workspace/blog` (exigido pelo gate do `bd`) |
 
 ## Ambiente medido (Windows, 2026-10-15; macOS, 2026-11-29)
 

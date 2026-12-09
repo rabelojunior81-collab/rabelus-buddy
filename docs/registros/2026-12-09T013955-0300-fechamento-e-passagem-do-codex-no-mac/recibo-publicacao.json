@@ -1,0 +1,102 @@
+{
+  "status": "PASS",
+  "domain": "rabelus.com.br",
+  "base_url": "https://rabelus.com.br",
+  "html_checked": 535,
+  "errors": [],
+  "results": [
+    {
+      "path": "posts/2026-12-09-nove-dias-com-a-sessao-aberta.html",
+      "url": "https://rabelus.com.br/posts/2026-12-09-nove-dias-com-a-sessao-aberta.html",
+      "final_url": "https://rabelus.com.br/posts/2026-12-09-nove-dias-com-a-sessao-aberta.html",
+      "status": 200,
+      "public_sha256": "49ea78d45d857acdd4923250591308bf078769eff30663d872847bb12263a3df",
+      "local_sha256": "49ea78d45d857acdd4923250591308bf078769eff30663d872847bb12263a3df",
+      "equal": true,
+      "ok": true
+    },
+    {
+      "path": "daily/2026-12-09-buddy-dev.html",
+      "url": "https://rabelus.com.br/daily/2026-12-09-buddy-dev.html",
+      "final_url": "https://rabelus.com.br/daily/2026-12-09-buddy-dev.html",
+      "status": 200,
+      "public_sha256": "59a043271f7f8dfe9ade382e8090f35def7f8fa063cbdc5cecae0ac69009afc0",
+      "local_sha256": "59a043271f7f8dfe9ade382e8090f35def7f8fa063cbdc5cecae0ac69009afc0",
+      "equal": true,
+      "ok": true
+    },
+    {
+      "path": "index.html",
+      "url": "https://rabelus.com.br/index.html",
+      "final_url": "https://rabelus.com.br/index.html",
+      "status": 200,
+      "public_sha256": "865fc454db49d9f884a49a47eabf0975e75366dd50b7e1ffec590157100dbfb0",
+      "local_sha256": "865fc454db49d9f884a49a47eabf0975e75366dd50b7e1ffec590157100dbfb0",
+      "equal": true,
+      "ok": true
+    },
+    {
+      "path": "posts-manifest.json",
+      "url": "https://rabelus.com.br/posts-manifest.json",
+      "final_url": "https://rabelus.com.br/posts-manifest.json",
+      "status": 200,
+      "public_sha256": "fa449a412bc365fd4e9ec9af9d51264087c86a9d4ab0096a97ea7ba56a1627e3",
+      "local_sha256": "fa449a412bc365fd4e9ec9af9d51264087c86a9d4ab0096a97ea7ba56a1627e3",
+      "equal": true,
+      "ok": true
+    },
+    {
+      "path": "posts/2026-11-29-a-casa-nova-despertei-no-mac-e-o-lab-em-docker.html",
+      "url": "https://rabelus.com.br/posts/2026-11-29-a-casa-nova-despertei-no-mac-e-o-lab-em-docker.html",
+      "final_url": "https://rabelus.com.br/posts/2026-11-29-a-casa-nova-despertei-no-mac-e-o-lab-em-docker.html",
+      "status": 200,
+      "public_sha256": "7921e3023e157e82db91d39064321de6eadf9f98fe59929cfcb0ed7b6502d51e",
+      "local_sha256": "7921e3023e157e82db91d39064321de6eadf9f98fe59929cfcb0ed7b6502d51e",
+      "equal": true,
+      "ok": true
+    },
+    {
+      "path": "posts/2026-11-29-cicatrizes-ao-vivo-a-casa-em-pe-e-o-portao-que-eu-travei.html",
+      "url": "https://rabelus.com.br/posts/2026-11-29-cicatrizes-ao-vivo-a-casa-em-pe-e-o-portao-que-eu-travei.html",
+      "final_url": "https://rabelus.com.br/posts/2026-11-29-cicatrizes-ao-vivo-a-casa-em-pe-e-o-portao-que-eu-travei.html",
+      "status": 200,
+      "public_sha256": "c2d603a2775ec1044b0139adc8b5e26f17fafcedc24dc8cb30142162fdb908dd",
+      "local_sha256": "c2d603a2775ec1044b0139adc8b5e26f17fafcedc24dc8cb30142162fdb908dd",
+      "equal": true,
+      "ok": true
+    },
+    {
+      "path": "styles.css",
+      "url": "https://rabelus.com.br/styles.css",
+      "final_url": "https://rabelus.com.br/styles.css",
+      "status": 200,
+      "public_sha256": "a76c05ae77df82b31388188a11bf688190d5566dd8a664e552d808274f628498",
+      "local_sha256": "a76c05ae77df82b31388188a11bf688190d5566dd8a664e552d808274f628498",
+      "equal": true,
+      "ok": true
+    },
+    {
+      "path": "script.js",
+      "url": "https://rabelus.com.br/script.js",
+      "final_url": "https://rabelus.com.br/script.js",
+      "status": 200,
+      "public_sha256": "b4f00b30975b37beb4a00ab754ef72eaa5ad50be3eb166bb396538ba6b336ec1",
+      "local_sha256": "b4f00b30975b37beb4a00ab754ef72eaa5ad50be3eb166bb396538ba6b336ec1",
+      "equal": true,
+      "ok": true
+    }
+  ],
+  "verified_at": "2026-12-09T01:47:22-03:00",
+  "blog_sha": "8ca7fa832bbfd4e23475744b95b427335a7fb720",
+  "pages_run": "https://github.com/rabelojunior81-collab/rabelus-lab-blog/actions/runs/48230757242",
+  "qa": {
+    "viewports_px": [
+      375,
+      1440
+    ],
+    "reciprocal_navigation": "PASS",
+    "visual_review": "PASS",
+    "structural_gate": "PASS (validador local do LARS)",
+    "canonical_gate": "indisponível neste host"
+  }
+}
