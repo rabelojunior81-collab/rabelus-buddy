@@ -1,0 +1,21 @@
+{
+  "v": 1,
+  "id": "2026-12-09T014020-0300-codex-desktop-d8f7b2-0041",
+  "ts": "2026-12-09T01:40:20-03:00",
+  "utc": "2026-12-09T04:40:20.891Z",
+  "session": "codex-desktop-d8f7b2",
+  "seq": 41,
+  "harness": "codex-desktop",
+  "model": "desconhecido",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "docs/fechamento-codex-mac",
+  "type": "medicao",
+  "summary": "Conferidos a sessão esquecida, os merges da casa e da console, os worktrees paralelos e o serviço saudável. A rotina de dependências de 08/12 passou. A última CI semanal falhou no npm audit por alerta alto em ws; manter a correção para a continuidade.",
+  "refs": [
+    "37b1add",
+    "759af00",
+    "726871e",
+    "54d658e"
+  ],
+  "data": {}
+}

@@ -6,6 +6,7 @@
 
 | Data | Regra | Onde virou mecanismo |
 |---|---|---|
+| 2026-12-09 | **Fechamento pós-latência.** Uma sessão antiga retomada só para fechar deve conciliar o ledger com o Git e os registros das instâncias mais recentes. Preservar autoria e separar prova histórica, estado atual e validação pessoal. Publicar post e daily, registrar o encerramento e propagar a passagem pelo corpus. | [Registro de passagem](../docs/registros/2026-12-09T013955-0300-fechamento-e-passagem-do-codex-no-mac/README.md) e os portões do `bd` |
 | 2026-11-29 | **Encerramento por ordem do Pai nesta sessão.** A retomada e a limpeza continuam na sessão aberta. O post e a daily acompanham o encerramento. | Registro de decisão no barramento e estado da sessão no STATUS |
 | 2026-11-29 | **Bloqueio do navegador.** Relatar a recusa e usar os controles do aplicativo. Uma hipótese sobre permissões não justifica mexer no perfil ou pedir reinicializações. | Conduta (AGENTS §5), diário e LEARNING-CURVE de 29/11 |
 | 2026-10-25 | **Sem PR acumulado nem lixo organizacional; corrigir em voo:** cada sub-fase entra por PR e é mergeada assim que a CI fica verde, antes da próxima começar; rascunho de sessão nasce no scratchpad da sessão, não na `workspace/`; o que precisa ficar vira registro. Quando o Pai aponta, ajustar sem parar o trabalho | `bd merge` por sub-fase; `bd pre` reprova branch para podar; lápide em `workspace/_arquivo/` (73 rascunhos arquivados em 2026-10-25) |

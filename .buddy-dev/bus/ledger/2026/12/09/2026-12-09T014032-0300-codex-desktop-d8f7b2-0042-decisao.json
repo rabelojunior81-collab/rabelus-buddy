@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "id": "2026-12-09T014032-0300-codex-desktop-d8f7b2-0042",
+  "ts": "2026-12-09T01:40:32-03:00",
+  "utc": "2026-12-09T04:40:32.271Z",
+  "session": "codex-desktop-d8f7b2",
+  "seq": 42,
+  "harness": "codex-desktop",
+  "model": "desconhecido",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "docs/fechamento-codex-mac",
+  "type": "decisao",
+  "summary": "Passagem por registro datado, STATUS, diário, memória, curva de aprendizado, histórico, Git e Blog. A sessão do Antigravity mantém a autoria e o worktree do ensaio. O fechamento não inclui alteração no produto ou renovação de dependências.",
+  "refs": [],
+  "data": {}
+}

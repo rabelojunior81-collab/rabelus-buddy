@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "id": "2026-12-09T014724-0300-codex-desktop-d8f7b2-0047",
+  "ts": "2026-12-09T01:47:24-03:00",
+  "utc": "2026-12-09T04:47:24.832Z",
+  "session": "codex-desktop-d8f7b2",
+  "seq": 47,
+  "harness": "codex-desktop",
+  "model": "desconhecido",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "docs/fechamento-codex-mac",
+  "type": "session-end",
+  "summary": "Fecho solicitado em 09/12 após cerca de nove dias de latência. Revisão, superfícies e passagem publicadas. Post e daily verificados no domínio público. A CI semanal tem alerta alto em dependência transitiva, entregue à continuidade. Docker e sessões paralelas preservados.",
+  "refs": [],
+  "data": {}
+}

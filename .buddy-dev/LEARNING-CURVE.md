@@ -290,3 +290,13 @@ O Pai aprovou a console web servida pelo núcleo para demonstrar o M0. A valida�
 ## lote #0051-#0051
 
 A rota e o esforço pertencem à execução. No ensaio da console, a conexão da conta e a disponibilidade de cada executor também foram conferidas separadamente.
+
+
+## 2026-12-09 · fechamento depois da latência
+
+- O erro de 29/11 teve duas partes. Insisti em intervir numa recusa de autoridade do navegador e apresentei como fato uma hipótese sobre o armazenamento da decisão. O marco verificável é o erro devolvido pelo navegador. A limpeza restaurou o perfil. O ensaio posterior comprova a abertura e os Ajustes naquele momento, sem confirmar a causa da recusa anterior.
+- O chat continha fechamentos de duas sessões anteriores. O barramento ainda tinha a terceira aberta. Antes de anunciar um fechamento, conferir a identidade da sessão no `bd contexto`, a última atividade no ledger e o marcador `session-end`. Preservar as sessões paralelas. [Registro de passagem](../docs/registros/2026-12-09T013955-0300-fechamento-e-passagem-do-codex-no-mac/README.md).
+
+## lote #0052-#0052
+
+A console nasceu com validação de uso real no Mac do Pai. O teste da suíte, a abertura autenticada e a operação de painéis são três evidências distintas. Preservar a data e o ambiente de cada uma.

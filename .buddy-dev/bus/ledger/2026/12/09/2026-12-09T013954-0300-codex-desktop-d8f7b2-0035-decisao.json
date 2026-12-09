@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "id": "2026-12-09T013954-0300-codex-desktop-d8f7b2-0035",
+  "ts": "2026-12-09T01:39:54-03:00",
+  "utc": "2026-12-09T04:39:54.951Z",
+  "session": "codex-desktop-d8f7b2",
+  "seq": 35,
+  "harness": "codex-desktop",
+  "model": "desconhecido",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "docs/fechamento-codex-mac",
+  "type": "decisao",
+  "summary": "Ordem de 09/12: retomar exclusivamente para revisar, publicar e encerrar a sessão do Codex de 29/11, com passagem pelo corpus compartilhado às instâncias mais recentes.",
+  "refs": [],
+  "data": {}
+}

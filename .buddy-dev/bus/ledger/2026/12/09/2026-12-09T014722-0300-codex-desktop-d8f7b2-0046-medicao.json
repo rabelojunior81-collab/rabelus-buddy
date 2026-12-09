@@ -1,0 +1,19 @@
+{
+  "v": 1,
+  "id": "2026-12-09T014722-0300-codex-desktop-d8f7b2-0046",
+  "ts": "2026-12-09T01:47:22-03:00",
+  "utc": "2026-12-09T04:47:22.628Z",
+  "session": "codex-desktop-d8f7b2",
+  "seq": 46,
+  "harness": "codex-desktop",
+  "model": "desconhecido",
+  "host": "Adilsons-Mac-mini.local",
+  "branch": "docs/fechamento-codex-mac",
+  "type": "medicao",
+  "summary": "Post e daily de 09/12 verificados no Pages do SHA publicado: oito arquivos com HTTP 200 e bytes iguais. QA local em 375 e 1440 px, gate estrutural local verde e 499 testes mais tipos verdes. Gate canônico editorial indisponível no host.",
+  "refs": [
+    "8ca7fa8",
+    "48230757242"
+  ],
+  "data": {}
+}
